@@ -15,6 +15,9 @@ const rares = filterCards(cards, '', { ...EMPTY_FILTERS, rarities: ['rare', 'myt
 assert.ok(rares.length > 0);
 assert.ok(rares.every((card) => ['rare', 'mythic'].includes(card.rarity) && card.typeLine.includes('Creature') && card.manaValue >= 2 && card.manaValue <= 4));
 const fixture = { ...cards[0], colors: [], prices: { usd: null }, power: null, manaValue: 0 };
+const offColorAbility = { ...fixture, colors: ['G'], colorIdentity: ['G', 'U'] };
+assert.equal(filterCards([offColorAbility], '', { ...EMPTY_FILTERS, colors: ['U'] }).length, 0, 'Identity-only colors must not match');
+assert.equal(filterCards([offColorAbility], '', { ...EMPTY_FILTERS, colors: ['G'], colorMode: 'exact' }).length, 1, 'Filters use actual card color');
 assert.equal(filterCards([fixture], '', { ...EMPTY_FILTERS, priceMax: '5' }).length, 0, 'Missing prices are not zero');
 assert.equal(filterCards([{ ...fixture, power: '*' }], '', { ...EMPTY_FILTERS, powerMin: '0' }).length, 0, 'Variable stats are not numeric');
 assert.equal(filterCards([fixture], '', { ...EMPTY_FILTERS, manaMin: '0', manaMax: '0' }).length, 1, 'Zero is a valid range');
@@ -22,4 +25,4 @@ assert.equal(filterCards([fixture], '', { ...EMPTY_FILTERS, manaMin: '4', manaMa
 for (const direction of ['asc', 'desc']) {
   assert.equal(sortCards([{ ...fixture, name: 'Unknown' }, { ...fixture, name: 'Priced', prices: { usd: '1.00' } }], 'price', direction).at(-1).name, 'Unknown');
 }
-console.log(`Filter checks passed against ${cards.length} cards, including color identity, combined filters, zero ranges, missing prices, and variable stats.`);
+console.log(`Filter checks passed against ${cards.length} cards, including card-color-only filtering, combined filters, zero ranges, missing prices, and variable stats.`);

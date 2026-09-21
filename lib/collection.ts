@@ -44,11 +44,11 @@ export const TEXT_FILTERS = {
 export type TextFilter = keyof typeof TEXT_FILTERS;
 export type Filters = Record<TextFilter, string> & {
   colors: string[]; rarities: string[]; types: string[]; properties: string[];
-  colorSource: 'colors' | 'colorIdentity'; colorMode: 'any' | 'all' | 'exact' | 'within';
+  colorMode: 'any' | 'all' | 'exact' | 'within';
 };
 export const EMPTY_FILTERS: Filters = {
   ...Object.fromEntries(Object.keys(TEXT_FILTERS).map((key) => [key, ''])) as Record<TextFilter, string>,
-  colors: [], rarities: [], types: [], properties: [], colorSource: 'colors', colorMode: 'any',
+  colors: [], rarities: [], types: [], properties: [], colorMode: 'any',
 };
 export const SORT_OPTIONS = [
   ['name', 'Name'], ['manaValue', 'Mana value'], ['rarity', 'Rarity'], ['owned', 'Copies owned'],
@@ -85,7 +85,7 @@ export function filterCards(cards: Card[], query: string, filters: Filters): Car
   const words = query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   return cards.filter((card) => {
     const text = [card.name, card.typeLine, card.oracleText, card.setName, card.set, card.artist, card.arenaId, card.collectorNumber].join(' ').toLocaleLowerCase();
-    if (!words.every((word) => text.includes(word)) || !matchesColors(card[filters.colorSource], filters.colors, filters.colorMode)) return false;
+    if (!words.every((word) => text.includes(word)) || !matchesColors(card.colors, filters.colors, filters.colorMode)) return false;
     if (filters.rarities.length && !filters.rarities.includes(card.rarity)) return false;
     const types = card.typeLine.split(' // ').flatMap((face) => face.split(' — ')[0].split(' '));
     if (filters.types.length && !filters.types.some((type) => types.includes(type))) return false;

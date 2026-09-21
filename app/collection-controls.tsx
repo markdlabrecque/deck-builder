@@ -56,10 +56,9 @@ export function FilterSidebar({ filters, cards, update, toggle, clear, close, re
     <div className="sidebar-heading"><h2><Icon name="filter" /> Filters</h2><button className="text-button" onClick={clear}>Reset</button><button className="icon-button mobile-close" onClick={close} aria-label="Close filters"><Icon name="close" /></button></div>
     <div className="sidebar-scroll">
       <FilterSection title="Colors" open count={filters.colors.length}>
-        <div className="segment-control"><button aria-pressed={filters.colorSource === 'colors'} onClick={() => update('colorSource', 'colors')}>Card color</button><button aria-pressed={filters.colorSource === 'colorIdentity'} onClick={() => update('colorSource', 'colorIdentity')}>Identity</button></div>
         <div className="color-options">{COLOR_OPTIONS.map(({ value, label }) => <button key={value} className={`color-option color-${value.toLowerCase()}`} aria-label={label} title={label} aria-pressed={filters.colors.includes(value)} onClick={() => toggle('colors', value)}><ManaSymbol value={`{${value}}`} />{filters.colors.includes(value) && <i><Icon name="check" size={10} /></i>}</button>)}</div>
         <label className="field inline-field"><span>Match</span><select aria-label="Color matching" value={filters.colorMode} onChange={(event) => update('colorMode', event.target.value as Filters['colorMode'])}><option value="any">Any selected color</option><option value="all">All selected colors</option><option value="exact">Exactly these colors</option><option value="within">Within these colors</option></select></label>
-        {filters.colorMode === 'within' && <p className="field-note">Includes colorless cards. Useful for a commander’s color identity.</p>}
+        {filters.colorMode === 'within' && <p className="field-note">Includes colorless cards.</p>}
       </FilterSection>
       <FilterSection title="Rarity" open count={filters.rarities.length}><div className="check-grid">{RARITIES.map((rarity) => <label className="check-option" key={rarity}><input type="checkbox" checked={filters.rarities.includes(rarity)} onChange={() => toggle('rarities', rarity)} /><span className={`rarity-dot rarity-${rarity}`} />{labelFor(rarity)}</label>)}</div></FilterSection>
       <FilterSection title="Mana value" open count={Number(Boolean(filters.manaMin || filters.manaMax))}>
