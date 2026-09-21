@@ -155,7 +155,7 @@ property of Wizards of the Coast. This project is unaffiliated with either.
 # GitHub Pages
 
 The site deploys to https://markdlabrecque.github.io/deck-builder/ from pushes to
-`master` using `.github/workflows/pages.yml`. In repository Settings → Pages,
+`main` using `.github/workflows/pages.yml`. In repository Settings → Pages,
 choose **GitHub Actions** as the source before the first deployment.
 
 `npm run build:pages` uses the installed Next.js static exporter to write `out/`.
