@@ -1,0 +1,114 @@
+{
+  "{10}": {
+    "src": "/symbols/10.svg",
+    "label": "ten generic mana"
+  },
+  "{1}": {
+    "src": "/symbols/1.svg",
+    "label": "one generic mana"
+  },
+  "{2/B}": {
+    "src": "/symbols/2-B.svg",
+    "label": "two generic mana or one black mana"
+  },
+  "{2/G}": {
+    "src": "/symbols/2-G.svg",
+    "label": "two generic mana or one green mana"
+  },
+  "{2/U}": {
+    "src": "/symbols/2-U.svg",
+    "label": "two generic mana or one blue mana"
+  },
+  "{2}": {
+    "src": "/symbols/2.svg",
+    "label": "two generic mana"
+  },
+  "{3}": {
+    "src": "/symbols/3.svg",
+    "label": "three generic mana"
+  },
+  "{4}": {
+    "src": "/symbols/4.svg",
+    "label": "four generic mana"
+  },
+  "{5}": {
+    "src": "/symbols/5.svg",
+    "label": "five generic mana"
+  },
+  "{6}": {
+    "src": "/symbols/6.svg",
+    "label": "six generic mana"
+  },
+  "{7}": {
+    "src": "/symbols/7.svg",
+    "label": "seven generic mana"
+  },
+  "{B/G}": {
+    "src": "/symbols/B-G.svg",
+    "label": "one black or green mana"
+  },
+  "{B/R}": {
+    "src": "/symbols/B-R.svg",
+    "label": "one black or red mana"
+  },
+  "{B}": {
+    "src": "/symbols/B.svg",
+    "label": "one black mana"
+  },
+  "{C}": {
+    "src": "/symbols/C.svg",
+    "label": "one colorless mana"
+  },
+  "{G/U}": {
+    "src": "/symbols/G-U.svg",
+    "label": "one green or blue mana"
+  },
+  "{G/W}": {
+    "src": "/symbols/G-W.svg",
+    "label": "one green or white mana"
+  },
+  "{G}": {
+    "src": "/symbols/G.svg",
+    "label": "one green mana"
+  },
+  "{R/G}": {
+    "src": "/symbols/R-G.svg",
+    "label": "one red or green mana"
+  },
+  "{R/W}": {
+    "src": "/symbols/R-W.svg",
+    "label": "one red or white mana"
+  },
+  "{R}": {
+    "src": "/symbols/R.svg",
+    "label": "one red mana"
+  },
+  "{U/B}": {
+    "src": "/symbols/U-B.svg",
+    "label": "one blue or black mana"
+  },
+  "{U/R}": {
+    "src": "/symbols/U-R.svg",
+    "label": "one blue or red mana"
+  },
+  "{U}": {
+    "src": "/symbols/U.svg",
+    "label": "one blue mana"
+  },
+  "{W/B}": {
+    "src": "/symbols/W-B.svg",
+    "label": "one white or black mana"
+  },
+  "{W/U}": {
+    "src": "/symbols/W-U.svg",
+    "label": "one white or blue mana"
+  },
+  "{W}": {
+    "src": "/symbols/W.svg",
+    "label": "one white mana"
+  },
+  "{X}": {
+    "src": "/symbols/X.svg",
+    "label": "X generic mana"
+  }
+}
