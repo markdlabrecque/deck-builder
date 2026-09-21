@@ -363,10 +363,13 @@ input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px;
 .mode-tabs button { min-height: 44px; border: 0; padding: 0 17px; border-radius: 6px; background: transparent; color: var(--muted); font-size: .875rem; font-weight: 550; white-space: nowrap; }
 .mode-tabs button[aria-selected="true"] { color: #f2cc90; background: #352d22; }
 .card-open { display: block; width: 100%; padding: 0; border: 0; border-radius: 8px; background: transparent; text-align: left; }
-.add-to-deck { display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 8px 10px; margin-top: 10px; border: 1px solid #584930; border-radius: 7px; background: #282319; color: #f1ce98; font-size: .875rem; }
+.collection-card-actions { display: flex; gap: 6px; margin-top: 10px; }
+.add-to-deck { display: flex; flex: 1; flex-direction: column; justify-content: center; align-items: center; gap: 2px; min-width: 0; min-height: 52px; padding: 6px 4px; border: 1px solid #584930; border-radius: 7px; background: #282319; color: #f1ce98; font-size: .875rem; }
 .add-to-deck:hover { background: #3a3021; border-color: var(--accent); }
-.add-to-deck > span:last-child { color: #b5aa96; font-size: .75rem; white-space: nowrap; }
-.card-table .add-to-deck { min-width: 130px; margin-top: 0; }
+.add-to-deck > small { color: #b5aa96; font-size: .75rem; white-space: nowrap; }
+.remove-from-deck { background: #23252b; border-color: #454953; color: #e1e5ec; }
+.remove-from-deck:hover { background: #303039; border-color: #727782; }
+.card-table .collection-card-actions { min-width: 150px; margin-top: 0; }
 .collection-deck-bar { display: flex; align-items: center; gap: 14px; min-width: 0; padding: 13px 16px; margin: 0 0 24px; border: 1px solid #4c402e; border-radius: 10px; background: linear-gradient(110deg, #262219, #191b20); }
 .collection-deck-bar > svg { color: var(--accent); flex-shrink: 0; }
 .active-deck-picker { display: grid; flex: 1; min-width: 0; }

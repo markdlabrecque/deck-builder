@@ -52,11 +52,21 @@ export function CollectionDeckBar({ store, open }: { store: DeckStore; open: () 
 }
 
 export function AddToDeck({ card, store }: { card: Card; store: DeckStore }) {
+  const actions = useRef<HTMLDivElement>(null);
   if (!store.active) return null;
   const count = store.countCopies(card.arenaId);
-  const atLimit = count >= store.copyLimit(card.arenaId);
   const reason = store.addIssue(card.arenaId);
-  return <button className="add-to-deck" disabled={store.blocked || !!reason} title={reason || `Add ${card.name} to ${deckName(store.active)}`} aria-label={`Add ${card.name} to deck`} onClick={() => store.adjust(store.active!.id, card.arenaId, 1)}><span>{store.legalityIssue(card.arenaId) ? 'Not legal' : atLimit ? `Max ${store.copyLimit(card.arenaId)}` : '+ Add'}</span><span aria-live="polite">{count ? `${count} in deck` : 'to deck'}</span></button>;
+  const showAdd = count === 0 || !reason;
+  return <div ref={actions} className="collection-card-actions" role="group" aria-label={`Deck controls for ${card.name}`}>
+    {showAdd && <button className="add-to-deck" disabled={store.blocked || !!reason} title={reason || `Add ${card.name} to ${deckName(store.active)}`} aria-label={`Add ${card.name} to deck`} onClick={() => {
+      store.adjust(store.active!.id, card.arenaId, 1);
+      if (count + 1 >= store.copyLimit(card.arenaId)) requestAnimationFrame(() => actions.current?.querySelector<HTMLButtonElement>('.remove-from-deck')?.focus());
+    }}><span>{reason ? 'Not legal' : '+ Add'}</span>{!count && <small>to deck</small>}</button>}
+    {count > 0 && <button className="add-to-deck remove-from-deck" disabled={store.blocked} title={`Remove one ${card.name} from ${deckName(store.active)}`} aria-label={`Remove one ${card.name} from deck`} onClick={() => {
+      store.removeCopy(store.active!.id, card.arenaId);
+      if (count === 1) requestAnimationFrame(() => actions.current?.querySelector<HTMLButtonElement>('.add-to-deck')?.focus());
+    }}><span>− Remove</span><small aria-live="polite">{count} in deck</small></button>}
+  </div>;
 }
 
 export function DeckBuilder({ store, cards, loading, browse, inspect }: { store: DeckStore; cards: Card[]; loading: boolean; browse: () => void; inspect: (card: Card) => void }) {
