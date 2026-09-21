@@ -36,6 +36,21 @@ new symbols. Screen-reader labels retain the full mana descriptions.
 
 Run `node scripts/verify-filters.mjs` with Node 24+ to check the filtering logic.
 
+## Set legend
+
+**Set Legend** opens a three-column overlay on iPad and desktop, defaulting to
+current Standard sets. **All Historic sets** shows the full released Arena set
+archive, including sets represented by only a few cards. Names and cached SVG
+icons are independent of the cards in your collection. Narrow phones use one
+column; the list scrolls inside the overlay, with its close control always visible.
+
+Run `npm run data:sets` to refresh public Arena set metadata and icons. The script
+uses Scryfall's Arena-available printings and the Standard list verified against
+[Wizards' Standard page](https://magic.wizards.com/en/formats/standard). Update
+its Standard codes when releases or rotation change the format. Through the
+Omenpaths is included from Wizards' list even when Scryfall omits its Arena flag.
+Set membership is not used to decide individual card legality.
+
 ## Replace the collection
 
 Use **Upload collection** and choose an Arena JSON export containing
@@ -68,6 +83,24 @@ Run `node scripts/verify-collection-import.mjs` with Node 24+ to check uploads.
 Use the Collection / Deck Builder tabs to switch modes. Create and name a deck,
 then use **+ Add** on collection cards (gallery or list), or **Add to deck** in a
 card preview. The active deck stays selected between modes and page reloads.
+
+Choose **Deck format**: Standard, Alchemy, Pioneer, Historic, or Timeless, including
+Traditional (best-of-three) variants. New decks default to Standard; older backups
+keep their cards and have no selected format until you choose one. Brawl and
+event-specific Limited pools are not included. The collection's gallery, list,
+search, and filters operate only on the active deck's legal card pool. Format
+choices persist in Local Storage and exported backups.
+
+Legality uses each card's cached Scryfall legality, including legal older printings,
+plus the [Arena best-of-one exceptions](https://magic.wizards.com/en/banned-restricted-list)
+for Leyline of Resonance in Standard and Tibalt's Trickery in Pioneer. Traditional
+formats do not apply those best-of-one-only bans. Timeless restricted cards have
+a one-copy cap shared across printings. Unknown, banned, or nonlegal cards cannot
+be added. Switching formats never deletes cards: incompatible cards and excess
+restricted copies appear in a collapsed **Needs review** section, outside the
+normal legal-card groups. Totals include these retained cards. Cached legality can
+age; refresh metadata when releases, bans, or rotation change a card's status.
+
 Deck Builder lets you adjust quantities, remove cards, and delete decks after
 confirmation. Basic lands have no copy limit; nonbasic lands and other cards are
 capped at four copies per name across all printings. Basic lands are identified
@@ -78,8 +111,8 @@ Older nonbasic counts above four are capped in memory with a notice to save the
 update; imports apply the same limit. Cards with unavailable metadata are
 preserved until their types are known, so loading cannot trim basic lands.
 Counts above recorded ownership are allowed for planning. This version does not
-enforce Standard's legal card pool, bans, minimum deck size, or card-text copy-limit
-exceptions, and does not provide a separate sideboard. If a sideboard is added,
+enforce minimum deck size or card-text copy-limit exceptions, and does not provide
+a separate sideboard. If a sideboard is added,
 the four-copy limit must span the combined main deck and sideboard (rule 100.4a).
 
 The deck summary counts creatures, other spells, and lands by quantity. Its mana
@@ -89,7 +122,7 @@ Card type uses the front face, with lands taking precedence over creature type;
 cards with unavailable metadata are called out and excluded from these analyses.
 
 Decks automatically save to `localStorage` under `vault.decks.v1`. Only deck
-names, IDs, quantities, and timestamps are stored; card metadata and imagery
+names, formats, IDs, quantities, and timestamps are stored; card metadata and imagery
 continue to come from the collection. Storage is specific to this browser and
 site address, and is not cloud-synced. Safari storage eviction, clearing site
 data, Private Browsing, or changing the site address can make decks unavailable.
@@ -102,6 +135,8 @@ you download it before an explicitly confirmed reset. Other browser tabs receive
 saved changes; conflicting unsaved changes require export/reload before editing.
 
 Run `node scripts/verify-decks.mjs` with Node 24+ to check the deck data model.
+Run `node scripts/verify-formats.mjs` to check format rules, backup compatibility,
+and the set legend's catalog and icons.
 
 ## Refresh card metadata
 
@@ -117,3 +152,16 @@ the output's `missingArenaIds` array.
 
 Card metadata and imagery are provided by Scryfall. Magic: The Gathering is
 property of Wizards of the Coast. This project is unaffiliated with either.
+# GitHub Pages
+
+The site deploys to https://markdlabrecque.github.io/deck-builder/ from pushes to
+`master` using `.github/workflows/pages.yml`. In repository Settings → Pages,
+choose **GitHub Actions** as the source before the first deployment.
+
+`npm run build:pages` uses the installed Next.js static exporter to write `out/`.
+It sets the repository base path for scripts, styles, data, icons, and social
+images. Only `out/` is uploaded; no application server is required. The regular
+`npm run dev` / `npm run build` Vinext workflow is unchanged.
+
+Decks and uploaded collections remain browser-local. Localhost and GitHub Pages
+use separate storage; export/import a deck backup to transfer decks.

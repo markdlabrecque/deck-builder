@@ -6,6 +6,8 @@ import { AddToDeck, CollectionDeckBar, DeckBuilder, DeckStorageNotice } from './
 import { useDecks } from './use-decks';
 import { useCollection } from './use-collection';
 import { CollectionUpload } from './collection-upload';
+import { SetLegend } from './set-legend';
+import { isLegalForFormat } from '../lib/formats';
 import { deckName } from '../lib/decks';
 import {
   COLOR_OPTIONS, EMPTY_FILTERS, PROPERTY_OPTIONS, SORT_OPTIONS, TEXT_FILTERS,
@@ -36,6 +38,7 @@ export default function Home() {
   const [visible, setVisible] = useState(PAGE_SIZE);
   const [mobileFilters, setMobileFilters] = useState(false);
   const [selected, setSelected] = useState<Card | null>(null);
+  const [showSetLegend, setShowSetLegend] = useState(false);
   const searchRef = useRef<HTMLInputElement>(null);
   const sidebarRef = useRef<HTMLElement>(null);
   const filterButtonRef = useRef<HTMLButtonElement>(null);
@@ -43,12 +46,12 @@ export default function Home() {
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
-        if (!selected && !mobileFilters && mode === 'collection') { event.preventDefault(); searchRef.current?.focus(); }
+        if (!selected && !showSetLegend && !mobileFilters && mode === 'collection') { event.preventDefault(); searchRef.current?.focus(); }
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [selected, mobileFilters, mode]);
+  }, [selected, showSetLegend, mobileFilters, mode]);
 
   useEffect(() => {
     if (!mobileFilters) return;
@@ -76,8 +79,13 @@ export default function Home() {
     };
   }, [mobileFilters]);
 
-  const allCards = collection?.cards ?? [];
-  const cards = useMemo(() => sortCards(filterCards(collection?.cards ?? [], query, filters), sort, direction), [collection, query, filters, sort, direction]);
+  const activeFormat = deckStore.active?.format;
+  const allCards = useMemo(() => (collection?.cards ?? []).filter(card => isLegalForFormat(card, activeFormat)), [collection, activeFormat]);
+  const cards = useMemo(() => sortCards(filterCards(allCards, query, filters), sort, direction), [allCards, query, filters, sort, direction]);
+  useEffect(() => {
+    setVisible(PAGE_SIZE);
+    setFilters(current => ({ ...current, format: '', legality: '' }));
+  }, [deckStore.active?.id, activeFormat]);
   const stats = useMemo(() => {
     const source = collection?.cards ?? [];
     return { unique: collection?.totalUnique ?? 0, copies: collection?.totalOwned ?? 0, sets: unique(source, (card) => card.set).length };
@@ -136,6 +144,7 @@ export default function Home() {
           <button id="mode-collection" role="tab" aria-selected={mode === 'collection'} aria-controls="collection-panel" tabIndex={mode === 'collection' ? 0 : -1} onClick={() => switchMode('collection')}>Collection</button>
           <button id="mode-decks" role="tab" aria-selected={mode === 'decks'} aria-controls="decks-panel" tabIndex={mode === 'decks' ? 0 : -1} onClick={() => switchMode('decks')}>Deck Builder</button>
         </nav>
+        <button className="secondary-button set-legend-trigger" onClick={() => setShowSetLegend(true)}>Set Legend</button>
         <div className="header-right"><span className="arena-badge">MTG Arena</span><span className="local-label">Personal library</span></div>
       </header>
 
@@ -189,7 +198,8 @@ export default function Home() {
         </main>
       </div>
       <div id="decks-panel" role="tabpanel" aria-labelledby="mode-decks" hidden={mode !== 'decks'}><DeckBuilder store={deckStore} cards={collectionStore.catalog} loading={!collection && !error} browse={() => switchMode('collection')} inspect={setSelected} /></div>
-      {selected && <CardDetails card={selected} close={() => setSelected(null)} activeDeckName={deckStore.active ? deckName(deckStore.active) : undefined} deckCount={deckStore.countCopies(selected.arenaId)} deckLimit={deckStore.copyLimit(selected.arenaId)} addDisabled={deckStore.blocked || deckStore.countCopies(selected.arenaId) >= deckStore.copyLimit(selected.arenaId)} removeDisabled={deckStore.blocked || deckStore.countCopies(selected.arenaId) === 0} onAdd={deckStore.active ? () => deckStore.adjust(deckStore.active!.id, selected.arenaId, 1) : undefined} onRemove={deckStore.active ? () => deckStore.removeCopy(deckStore.active!.id, selected.arenaId) : undefined} />}
+      {selected && <CardDetails card={selected} close={() => setSelected(null)} activeDeckName={deckStore.active ? deckName(deckStore.active) : undefined} deckCount={deckStore.countCopies(selected.arenaId)} deckLimit={deckStore.copyLimit(selected.arenaId)} addDisabledReason={deckStore.addIssue(selected.arenaId)} addDisabled={deckStore.blocked || !!deckStore.addIssue(selected.arenaId)} removeDisabled={deckStore.blocked || deckStore.countCopies(selected.arenaId) === 0} onAdd={deckStore.active ? () => deckStore.adjust(deckStore.active!.id, selected.arenaId, 1) : undefined} onRemove={deckStore.active ? () => deckStore.removeCopy(deckStore.active!.id, selected.arenaId) : undefined} />}
+      {showSetLegend && <SetLegend close={() => setShowSetLegend(false)} />}
     </div>
   );
 }

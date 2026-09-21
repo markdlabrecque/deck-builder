@@ -1,0 +1,43 @@
+import assert from 'node:assert/strict';
+import { readFile, access } from 'node:fs/promises';
+import { ARENA_FORMATS, cardFormatStatus, isLegalForFormat, formatCopyLimit } from '../lib/formats.ts';
+import { newDeck, parseDeckLibrary, changeQuantity } from '../lib/decks.ts';
+const card={name:'Sample',games:['arena'],legalities:{standard:'legal',historic:'legal',alchemy:'not_legal',pioneer:'legal',timeless:'restricted'}};
+assert.equal(ARENA_FORMATS.length,10);
+assert.ok(ARENA_FORMATS.every(f=>!f.value.includes('brawl')));
+for(const format of ['standard','standardbo3','historic','historicbo3','pioneer','pioneerbo3','timeless','timelessbo3'])assert.ok(isLegalForFormat(card,format));
+assert.equal(isLegalForFormat(card,'alchemy'),false);
+assert.equal(isLegalForFormat({...card,games:['paper']},'standard'),false);
+for(const status of ['banned','not_legal','suspended','unknown'])assert.equal(isLegalForFormat({...card,legalities:{standard:status}},'standard'),false);
+assert.equal(isLegalForFormat(undefined,'standard'),false);
+assert.equal(isLegalForFormat(card,undefined),true);
+assert.equal(isLegalForFormat({...card,name:'Leyline of Resonance'},'standard'),false);
+assert.equal(isLegalForFormat({...card,name:'Leyline of Resonance'},'standardbo3'),true);
+assert.equal(isLegalForFormat({...card,name:"Tibalt's Trickery"},'pioneer'),false);
+assert.equal(isLegalForFormat({...card,name:"Tibalt's Trickery"},'pioneerbo3'),true);
+assert.equal(cardFormatStatus(card,'timeless'),'restricted');
+assert.equal(formatCopyLimit(card,'timeless',4),1);
+assert.equal(formatCopyLimit(card,'standard',Infinity),Infinity);
+const first=newDeck();assert.equal(first.format,'standard');
+for(const format of ARENA_FORMATS){
+ const deck={...first,format:format.value,cards:[{arenaId:1,quantity:3}]};
+ const library={version:1,activeDeckId:deck.id,decks:[deck]};
+ assert.deepEqual(parseDeckLibrary(JSON.stringify(library)),library);
+}
+const legacy={...first};delete legacy.format;
+assert.equal(parseDeckLibrary(JSON.stringify({version:1,activeDeckId:legacy.id,decks:[legacy]})).decks[0].format,undefined);
+assert.throws(()=>parseDeckLibrary(JSON.stringify({version:1,activeDeckId:first.id,decks:[{...first,format:'brawl'}]})));
+const names=new Map([[1,'Restricted'],[2,'Restricted']]);
+const restricted=changeQuantity({...first,format:'timeless'},1,4,names,new Set(),1);
+assert.equal(restricted.cards[0].quantity,1);
+assert.equal(changeQuantity(restricted,2,1,names,new Set(),1).cards.length,1);
+const excess={...first,cards:[{arenaId:1,quantity:3}]};
+assert.deepEqual(changeQuantity(excess,1,1,names,new Set(),1),excess,'Do not silently trim existing excess copies');
+const index=JSON.parse(await readFile(new URL('../public/data/arena-sets.json',import.meta.url),'utf8'));
+assert.equal(index.sets.filter(s=>s.standard).length,19);
+assert.ok(index.sets.find(s=>s.code==='om1')?.standard);
+assert.ok(index.sets.find(s=>s.code==='dmu')&&!index.sets.find(s=>s.code==='dmu').standard);
+assert.ok(index.sets.length>150,'Legend must cover Arena beyond the owned collection');
+assert.equal(new Set(index.sets.map(s=>s.code)).size,index.sets.length);
+for(const set of index.sets){assert.ok(set.releasedAt<=index.updatedAt.slice(0,10));await access(new URL('../public'+set.icon,import.meta.url));}
+console.log('PASS: format legality, BO1 exceptions, restricted copies, legacy/format backups, full Arena set catalog and icons.');

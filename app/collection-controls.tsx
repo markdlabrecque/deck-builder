@@ -4,6 +4,7 @@ import { useEffect, useId, useMemo, useRef, useState, useSyncExternalStore, type
 import { CARD_TYPES, COLOR_OPTIONS, PROPERTY_OPTIONS, RARITIES, labelFor, unique, type Card, type Filters, type TextFilter } from '../lib/collection';
 import { DetailPages, type DetailBlock } from './detail-pages';
 import symbolData from '../lib/mana-symbols.json';
+import { assetPath } from '../lib/asset-path';
 
 export function Icon({ name, size = 18 }: { name: 'search' | 'filter' | 'grid' | 'list' | 'close' | 'chevron' | 'arrow' | 'external' | 'cards' | 'check' | 'trash'; size?: number }) {
   const paths: Record<typeof name, ReactNode> = {
@@ -26,7 +27,7 @@ const manaSymbols: Record<string, { src: string; label: string }> = symbolData;
 
 function ManaSymbol({ value }: { value: string }) {
   const symbol = manaSymbols[value];
-  return symbol ? <img className="mana-symbol" src={symbol.src} width={20} height={20} alt="" aria-hidden="true" draggable={false} /> : <span className="mana-symbol mana-fallback" aria-hidden="true">{value.slice(1, -1)}</span>;
+  return symbol ? <img className="mana-symbol" src={assetPath(symbol.src)} width={20} height={20} alt="" aria-hidden="true" draggable={false} /> : <span className="mana-symbol mana-fallback" aria-hidden="true">{value.slice(1, -1)}</span>;
 }
 
 export function ManaCost({ value }: { value: string }) {
@@ -129,7 +130,7 @@ const subscribeToNarrowDetails = (listener: () => void) => {
 };
 const narrowDetailSnapshot = () => window.matchMedia('(max-width: 680px)').matches;
 
-export function CardDetails({ card, close, onAdd, onRemove, activeDeckName, deckCount = 0, deckLimit = 4, addDisabled = false, removeDisabled = false }: { card: Card; close: () => void; onAdd?: () => void; onRemove?: () => void; activeDeckName?: string; deckCount?: number; deckLimit?: number; addDisabled?: boolean; removeDisabled?: boolean }) {
+export function CardDetails({ card, close, onAdd, onRemove, activeDeckName, deckCount = 0, deckLimit = 4, addDisabled = false, addDisabledReason = '', removeDisabled = false }: { card: Card; close: () => void; onAdd?: () => void; onRemove?: () => void; activeDeckName?: string; deckCount?: number; deckLimit?: number; addDisabled?: boolean; addDisabledReason?: string; removeDisabled?: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const tabs = useRef<HTMLDivElement>(null);
   const narrow = useSyncExternalStore(subscribeToNarrowDetails, narrowDetailSnapshot, () => false);
@@ -204,8 +205,8 @@ export function CardDetails({ card, close, onAdd, onRemove, activeDeckName, deck
           </div>
           <footer className="detail-footer">{onAdd && <div className="detail-deck-controls" role="group" aria-label={`Copies in ${activeDeckName}`} title={activeDeckName}>
             <button className="detail-remove-button" onClick={onRemove} disabled={removeDisabled || !onRemove} aria-label={`Remove one ${card.name} from deck`} title="Remove one copy">−</button>
-            <span className="detail-deck-count" role="status" aria-live="polite" title={deckLimit === Infinity ? 'Basic land: no copy limit' : 'Maximum 4 copies across all printings'}><strong>{deckCount}{Number.isFinite(deckLimit) && ` / ${deckLimit}`}</strong><small>in deck</small></span>
-            <button className="detail-add-button" onClick={onAdd} disabled={addDisabled} title={deckCount >= deckLimit ? 'Maximum 4 copies across all printings' : `Add to ${activeDeckName}`} aria-label={`Add ${card.name} to deck`}>+</button>
+            <span className="detail-deck-count" role="status" aria-live="polite" title={deckLimit === Infinity ? 'Basic land: no copy limit' : `Maximum ${deckLimit} copies across all printings`}><strong>{deckCount}{Number.isFinite(deckLimit) && ` / ${deckLimit}`}</strong><small>in deck</small></span>
+            <button className="detail-add-button" onClick={onAdd} disabled={addDisabled} title={addDisabledReason || `Add to ${activeDeckName}`} aria-label={`Add ${card.name} to deck`}>+</button>
           </div>}<a href={card.scryfallUri} target="_blank" rel="noreferrer"><span className="scryfall-prefix">View on </span>Scryfall <Icon name="external" size={16} /></a></footer>
         </section>
       </div>

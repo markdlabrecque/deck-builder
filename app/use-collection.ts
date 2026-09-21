@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { Card, Collection } from '../lib/collection';
+import { assetPath } from '../lib/asset-path';
 import { collectionFromSnapshot, resolveCollection, type CollectionSnapshot, type Ownership } from '../lib/collection-import';
 import { readCollectionSnapshot, saveCollectionSnapshot } from '../lib/collection-storage';
 
@@ -27,7 +28,7 @@ export function useCollection() {
       const saved = readCollectionSnapshot().catch(reason => { storageFailure = reason instanceof Error ? reason.message : 'Collection storage is unavailable.'; return null; });
       let base: Collection | null = null;
       try {
-        const response = await fetch('/data/cards.json', { signal: controller.signal });
+        const response = await fetch(assetPath('/data/cards.json'), { signal: controller.signal });
         if (!response.ok) throw new Error();
         const data = await response.json() as Collection;
         if (!data || !Array.isArray(data.cards)) throw new Error();

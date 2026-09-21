@@ -8,9 +8,11 @@
   "scripts": {
     "dev": "vinext dev",
     "build": "vinext build",
+    "build:pages": "node scripts/build-pages.mjs",
     "start": "vinext start",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
-    "data:refresh": "node scripts/enrich-collection.mjs"
+    "data:refresh": "node scripts/enrich-collection.mjs",
+    "data:sets": "node scripts/refresh-arena-sets.mjs"
   },
   "dependencies": {
     "next": "16.2.6",

@@ -2,10 +2,12 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { DECK_STORAGE_KEY, cardCopyLimit, changeQuantity, countCardCopies, emptyLibrary, isBasicLand, limitDeckLibrary, mergeDeckImport, newDeck, parseDeckLibrary, type DeckLibrary } from '../lib/decks';
+import { formatCopyLimit, formatLabel, isDeckFormat, isLegalForFormat, type FormatCard } from '../lib/formats';
 
 const limitNotice = 'Older decks exceeded four copies of a nonbasic card. Those counts have been capped at four, including other printings. Basic lands are unlimited. Save the updated decks to keep this change.';
 
-export function useDecks(cards?: { arenaId: number; name: string; typeLine: string }[]) {
+export function useDecks(cards?: (FormatCard & { arenaId: number; typeLine: string })[]) {
+  const byId = useMemo(() => new Map(cards?.map(card => [card.arenaId, card])), [cards]);
   const names = useMemo(() => new Map(cards?.map(card => [card.arenaId, card.name])), [cards]);
   const basicLands = useMemo(() => new Set(cards?.filter(card => isBasicLand(card.typeLine)).map(card => card.arenaId)), [cards]);
   const cardNames = useRef(names);
@@ -104,8 +106,16 @@ export function useDecks(cards?: { arenaId: number; name: string; typeLine: stri
   };
   const select = (id: string) => commit(value => value.decks.some(deck => deck.id === id) ? { ...value, activeDeckId: id } : value);
   const rename = (id: string, name: string) => commit(value => ({ ...value, decks: value.decks.map(deck => deck.id === id ? { ...deck, name: name.slice(0, 120), updatedAt: new Date().toISOString() } : deck) }));
+  const setFormat = (id: string, format: string) => {
+    if (!isDeckFormat(format)) return;
+    commit(value => ({ ...value, decks: value.decks.map(deck => deck.id === id ? { ...deck, format, updatedAt: new Date().toISOString() } : deck) }));
+  };
   const remove = (id: string) => commit(value => ({ ...value, decks: value.decks.filter(deck => deck.id !== id), activeDeckId: value.activeDeckId === id ? value.decks.find(deck => deck.id !== id)?.id ?? null : value.activeDeckId }));
-  const adjust = (id: string, arenaId: number, delta: number) => commit(value => ({ ...value, decks: value.decks.map(deck => deck.id === id ? changeQuantity(deck, arenaId, delta, cardNames.current, basicLandIds.current) : deck) }));
+  const adjust = (id: string, arenaId: number, delta: number) => commit(value => ({ ...value, decks: value.decks.map(deck => {
+    if (deck.id !== id || (delta > 0 && !isLegalForFormat(byId.get(arenaId), deck.format))) return deck;
+    const limit = formatCopyLimit(byId.get(arenaId), deck.format, cardCopyLimit(arenaId, basicLandIds.current));
+    return changeQuantity(deck, arenaId, delta, cardNames.current, basicLandIds.current, limit);
+  }) }));
   const removeCopy = (id: string, arenaId: number) => commit(value => ({ ...value, decks: value.decks.map(deck => {
     if (deck.id !== id) return deck;
     const entry = deck.cards.find(item => item.arenaId === arenaId) ?? deck.cards.find(item => cardNames.current.has(arenaId) && cardNames.current.get(item.arenaId) === cardNames.current.get(arenaId));
@@ -123,9 +133,12 @@ export function useDecks(cards?: { arenaId: number; name: string; typeLine: stri
     catch { setIssue('Deck storage is unavailable. Allow website storage in your browser settings, then reload.'); }
   };
   const active = library.decks.find(deck => deck.id === library.activeDeckId) ?? null;
-  return { library, ready, issue, blocked, saved, create, select, rename, remove, adjust, removeCopy, importBackup, reload, resetStorage,
+  const copyLimit = (arenaId: number) => formatCopyLimit(byId.get(arenaId), active?.format, cardCopyLimit(arenaId, basicLands));
+  const legalityIssue = (arenaId: number) => isLegalForFormat(byId.get(arenaId), active?.format) ? '' : !byId.has(arenaId) ? 'Card legality is unavailable' : `Not legal in ${formatLabel(active?.format)}`;
+  const addIssue = (arenaId: number) => legalityIssue(arenaId) || (active && countCardCopies(active, arenaId, names) >= copyLimit(arenaId) ? `Maximum ${copyLimit(arenaId)} ${copyLimit(arenaId) === 1 ? 'copy' : 'copies'} across all printings` : '');
+  return { library, ready, issue, blocked, saved, create, select, rename, setFormat, remove, adjust, removeCopy, importBackup, reload, resetStorage, legalityIssue, addIssue,
     countCopies: (arenaId: number) => active ? countCardCopies(active, arenaId, names) : 0,
-    copyLimit: (arenaId: number) => cardCopyLimit(arenaId, basicLands),
+    copyLimit,
     retry: () => commit(value => value), recovery: () => lastRaw.current,
     active };
 }

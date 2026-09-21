@@ -1,14 +1,16 @@
+import { isDeckFormat, type DeckFormat } from './formats.ts';
+
 export const DECK_STORAGE_KEY = 'vault.decks.v1';
 export const MAX_QUANTITY = 4;
 export type CardNames = ReadonlyMap<number, string>;
 export type BasicLandIds = ReadonlySet<number>;
 export type DeckEntry = { arenaId: number; quantity: number };
-export type Deck = { id: string; name: string; cards: DeckEntry[]; updatedAt: string };
+export type Deck = { id: string; name: string; format?: DeckFormat; cards: DeckEntry[]; updatedAt: string };
 export type DeckLibrary = { version: 1; activeDeckId: string | null; decks: Deck[] };
 export const emptyLibrary = (): DeckLibrary => ({ version: 1, activeDeckId: null, decks: [] });
 export const deckName = (deck: Deck) => deck.name.trim() || 'Untitled deck';
 export const deckSize = (deck: Deck) => deck.cards.reduce((total, card) => total + card.quantity, 0);
-export const newDeck = (): Deck => ({ id: makeDeckId(), name: 'Untitled deck', cards: [], updatedAt: new Date().toISOString() });
+export const newDeck = (): Deck => ({ id: makeDeckId(), name: 'Untitled deck', format: 'standard', cards: [], updatedAt: new Date().toISOString() });
 
 // Works on local-network HTTP previews as well as HTTPS (randomUUID needs HTTPS).
 export function makeDeckId(): string {
@@ -26,6 +28,7 @@ export function parseDeckLibrary(raw: string): DeckLibrary {
     if (!deck || typeof deck.id !== 'string' || !deck.id || deck.id.length > 120 || ids.has(deck.id)
       || typeof deck.name !== 'string' || deck.name.length > 120 || typeof deck.updatedAt !== 'string'
       || !Number.isFinite(Date.parse(deck.updatedAt)) || !Array.isArray(deck.cards) || deck.cards.length > 2000) return invalid();
+    if (deck.format !== undefined && !isDeckFormat(deck.format)) return invalid();
     ids.add(deck.id);
     const cardIds = new Set<number>();
     const cards = deck.cards.map((entry: DeckEntry) => {
@@ -34,7 +37,7 @@ export function parseDeckLibrary(raw: string): DeckLibrary {
       cardIds.add(entry.arenaId);
       return { arenaId: entry.arenaId, quantity: entry.quantity };
     });
-    return { id: deck.id, name: deck.name, updatedAt: deck.updatedAt, cards };
+    return { id: deck.id, name: deck.name, ...(deck.format ? { format: deck.format } : {}), updatedAt: deck.updatedAt, cards };
   });
   if (data.activeDeckId !== null && (typeof data.activeDeckId !== 'string' || !ids.has(data.activeDeckId))) return invalid();
   return { version: 1, decks, activeDeckId: data.activeDeckId };
@@ -74,10 +77,11 @@ export function limitDeckLibrary(library: DeckLibrary, names?: CardNames, basicL
   return changed ? { ...library, decks } : library;
 }
 
-export function changeQuantity(deck: Deck, arenaId: number, delta: number, names?: CardNames, basicLands?: BasicLandIds): Deck {
+export function changeQuantity(deck: Deck, arenaId: number, delta: number, names?: CardNames, basicLands?: BasicLandIds, copyLimit = cardCopyLimit(arenaId, basicLands)): Deck {
   const own = deck.cards.find(entry => entry.arenaId === arenaId)?.quantity ?? 0;
   const otherPrintings = countCardCopies(deck, arenaId, names) - own;
-  const limit = Math.min(Number.MAX_SAFE_INTEGER, cardCopyLimit(arenaId, basicLands));
+  const limit = Math.min(Number.MAX_SAFE_INTEGER, copyLimit);
+  if (delta > 0 && own + otherPrintings >= limit) return deck;
   const quantity = Math.max(0, delta < 0 ? own + delta : Math.min(limit - otherPrintings, own + delta));
   const cards = deck.cards.filter(entry => entry.arenaId !== arenaId);
   if (quantity > 0) cards.push({ arenaId, quantity });

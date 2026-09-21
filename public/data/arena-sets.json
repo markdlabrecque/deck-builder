@@ -1,0 +1,1543 @@
+{
+  "updatedAt": "2026-09-21T10:45:28.761Z",
+  "sourceUpdatedAt": "2026-09-20T21:05:34.635+00:00",
+  "standardSource": "https://magic.wizards.com/en/formats/standard",
+  "sets": [
+    {
+      "code": "hob",
+      "name": "The Hobbit",
+      "releasedAt": "2026-08-14",
+      "standard": true,
+      "arenaCards": 202,
+      "icon": "/set-icons/hob.svg"
+    },
+    {
+      "code": "hoc",
+      "name": "The Hobbit Eternal",
+      "releasedAt": "2026-08-14",
+      "standard": false,
+      "arenaCards": 104,
+      "icon": "/set-icons/hoc.svg"
+    },
+    {
+      "code": "msh",
+      "name": "Marvel Super Heroes",
+      "releasedAt": "2026-06-26",
+      "standard": true,
+      "arenaCards": 296,
+      "icon": "/set-icons/msh.svg"
+    },
+    {
+      "code": "msc",
+      "name": "Marvel Super Heroes Commander",
+      "releasedAt": "2026-06-26",
+      "standard": false,
+      "arenaCards": 351,
+      "icon": "/set-icons/msc.svg"
+    },
+    {
+      "code": "ysos",
+      "name": "Alchemy: Secrets of Strixhaven",
+      "releasedAt": "2026-05-19",
+      "standard": false,
+      "arenaCards": 32,
+      "icon": "/set-icons/ysos.svg"
+    },
+    {
+      "code": "sos",
+      "name": "Secrets of Strixhaven",
+      "releasedAt": "2026-04-24",
+      "standard": true,
+      "arenaCards": 282,
+      "icon": "/set-icons/sos.svg"
+    },
+    {
+      "code": "soc",
+      "name": "Secrets of Strixhaven Commander",
+      "releasedAt": "2026-04-24",
+      "standard": false,
+      "arenaCards": 10,
+      "icon": "/set-icons/soc.svg"
+    },
+    {
+      "code": "soa",
+      "name": "Secrets of Strixhaven Mystical Archive",
+      "releasedAt": "2026-04-24",
+      "standard": false,
+      "arenaCards": 65,
+      "icon": "/set-icons/soa.svg"
+    },
+    {
+      "code": "tmt",
+      "name": "Teenage Mutant Ninja Turtles",
+      "releasedAt": "2026-03-06",
+      "standard": true,
+      "arenaCards": 216,
+      "icon": "/set-icons/tmt.svg"
+    },
+    {
+      "code": "tmc",
+      "name": "Teenage Mutant Ninja Turtles Eternal",
+      "releasedAt": "2026-03-06",
+      "standard": false,
+      "arenaCards": 25,
+      "icon": "/set-icons/tmc.svg"
+    },
+    {
+      "code": "pza",
+      "name": "Teenage Mutant Ninja Turtles Source Material",
+      "releasedAt": "2026-03-06",
+      "standard": false,
+      "arenaCards": 20,
+      "icon": "/set-icons/pza.svg"
+    },
+    {
+      "code": "yecl",
+      "name": "Alchemy: Lorwyn Eclipsed",
+      "releasedAt": "2026-02-03",
+      "standard": false,
+      "arenaCards": 33,
+      "icon": "/set-icons/yecl.svg"
+    },
+    {
+      "code": "ecl",
+      "name": "Lorwyn Eclipsed",
+      "releasedAt": "2026-01-23",
+      "standard": true,
+      "arenaCards": 284,
+      "icon": "/set-icons/ecl.svg"
+    },
+    {
+      "code": "ecc",
+      "name": "Lorwyn Eclipsed Commander",
+      "releasedAt": "2026-01-23",
+      "standard": false,
+      "arenaCards": 4,
+      "icon": "/set-icons/ecc.svg"
+    },
+    {
+      "code": "tla",
+      "name": "Avatar: The Last Airbender",
+      "releasedAt": "2025-11-21",
+      "standard": true,
+      "arenaCards": 297,
+      "icon": "/set-icons/tla.svg"
+    },
+    {
+      "code": "tle",
+      "name": "Avatar: The Last Airbender Eternal",
+      "releasedAt": "2025-11-21",
+      "standard": false,
+      "arenaCards": 277,
+      "icon": "/set-icons/tle.svg"
+    },
+    {
+      "code": "mar",
+      "name": "Marvel Universe",
+      "releasedAt": "2025-09-26",
+      "standard": false,
+      "arenaCards": 100,
+      "icon": "/set-icons/mar.svg"
+    },
+    {
+      "code": "spm",
+      "name": "Marvel's Spider-Man",
+      "releasedAt": "2025-09-26",
+      "standard": false,
+      "arenaCards": 198,
+      "icon": "/set-icons/spm.svg"
+    },
+    {
+      "code": "aa3",
+      "name": "Arena Anthology 3",
+      "releasedAt": "2025-09-23",
+      "standard": false,
+      "arenaCards": 25,
+      "icon": "/set-icons/aa3.svg"
+    },
+    {
+      "code": "aa4",
+      "name": "Arena Anthology 4",
+      "releasedAt": "2025-09-23",
+      "standard": false,
+      "arenaCards": 28,
+      "icon": "/set-icons/aa4.svg"
+    },
+    {
+      "code": "om1",
+      "name": "Through the Omenpaths",
+      "releasedAt": "2025-09-23",
+      "standard": true,
+      "arenaCards": null,
+      "icon": "/set-icons/om1.svg"
+    },
+    {
+      "code": "omb",
+      "name": "Through the Omenpaths Bonus Sheet",
+      "releasedAt": "2025-09-23",
+      "standard": false,
+      "arenaCards": 40,
+      "icon": "/set-icons/omb.svg"
+    },
+    {
+      "code": "yeoe",
+      "name": "Alchemy: Edge of Eternities",
+      "releasedAt": "2025-08-19",
+      "standard": false,
+      "arenaCards": 41,
+      "icon": "/set-icons/yeoe.svg"
+    },
+    {
+      "code": "aa1",
+      "name": "Arena Anthology 1",
+      "releasedAt": "2025-08-19",
+      "standard": false,
+      "arenaCards": 26,
+      "icon": "/set-icons/aa1.svg"
+    },
+    {
+      "code": "aa2",
+      "name": "Arena Anthology 2",
+      "releasedAt": "2025-08-19",
+      "standard": false,
+      "arenaCards": 25,
+      "icon": "/set-icons/aa2.svg"
+    },
+    {
+      "code": "eoe",
+      "name": "Edge of Eternities",
+      "releasedAt": "2025-08-01",
+      "standard": true,
+      "arenaCards": 282,
+      "icon": "/set-icons/eoe.svg"
+    },
+    {
+      "code": "eoc",
+      "name": "Edge of Eternities Commander",
+      "releasedAt": "2025-08-01",
+      "standard": false,
+      "arenaCards": 4,
+      "icon": "/set-icons/eoc.svg"
+    },
+    {
+      "code": "eos",
+      "name": "Edge of Eternities: Stellar Sights",
+      "releasedAt": "2025-08-01",
+      "standard": false,
+      "arenaCards": 45,
+      "icon": "/set-icons/eos.svg"
+    },
+    {
+      "code": "fin",
+      "name": "Final Fantasy",
+      "releasedAt": "2025-06-13",
+      "standard": true,
+      "arenaCards": 337,
+      "icon": "/set-icons/fin.svg"
+    },
+    {
+      "code": "fic",
+      "name": "Final Fantasy Commander",
+      "releasedAt": "2025-06-13",
+      "standard": false,
+      "arenaCards": 21,
+      "icon": "/set-icons/fic.svg"
+    },
+    {
+      "code": "fca",
+      "name": "Final Fantasy: Through the Ages",
+      "releasedAt": "2025-06-13",
+      "standard": false,
+      "arenaCards": 65,
+      "icon": "/set-icons/fca.svg"
+    },
+    {
+      "code": "pa1",
+      "name": "Pioneer Anthology 1",
+      "releasedAt": "2025-05-05",
+      "standard": false,
+      "arenaCards": 11,
+      "icon": "/set-icons/pa1.svg"
+    },
+    {
+      "code": "ytdm",
+      "name": "Alchemy: Tarkir",
+      "releasedAt": "2025-04-29",
+      "standard": false,
+      "arenaCards": 30,
+      "icon": "/set-icons/ytdm.svg"
+    },
+    {
+      "code": "tdm",
+      "name": "Tarkir: Dragonstorm",
+      "releasedAt": "2025-04-11",
+      "standard": true,
+      "arenaCards": 293,
+      "icon": "/set-icons/tdm.svg"
+    },
+    {
+      "code": "tdc",
+      "name": "Tarkir: Dragonstorm Commander",
+      "releasedAt": "2025-04-11",
+      "standard": false,
+      "arenaCards": 10,
+      "icon": "/set-icons/tdc.svg"
+    },
+    {
+      "code": "ydft",
+      "name": "Alchemy: Aetherdrift",
+      "releasedAt": "2025-03-04",
+      "standard": false,
+      "arenaCards": 31,
+      "icon": "/set-icons/ydft.svg"
+    },
+    {
+      "code": "dft",
+      "name": "Aetherdrift",
+      "releasedAt": "2025-02-14",
+      "standard": true,
+      "arenaCards": 302,
+      "icon": "/set-icons/dft.svg"
+    },
+    {
+      "code": "drc",
+      "name": "Aetherdrift Commander",
+      "releasedAt": "2025-02-14",
+      "standard": false,
+      "arenaCards": 4,
+      "icon": "/set-icons/drc.svg"
+    },
+    {
+      "code": "pio",
+      "name": "Pioneer Masters",
+      "releasedAt": "2024-12-10",
+      "standard": false,
+      "arenaCards": 398,
+      "icon": "/set-icons/pio.svg"
+    },
+    {
+      "code": "fdn",
+      "name": "Foundations",
+      "releasedAt": "2024-11-15",
+      "standard": true,
+      "arenaCards": 574,
+      "icon": "/set-icons/fdn.svg"
+    },
+    {
+      "code": "j25",
+      "name": "Foundations Jumpstart",
+      "releasedAt": "2024-11-15",
+      "standard": false,
+      "arenaCards": 779,
+      "icon": "/set-icons/j25.svg"
+    },
+    {
+      "code": "ydsk",
+      "name": "Alchemy: Duskmourn",
+      "releasedAt": "2024-10-15",
+      "standard": false,
+      "arenaCards": 30,
+      "icon": "/set-icons/ydsk.svg"
+    },
+    {
+      "code": "dsk",
+      "name": "Duskmourn: House of Horror",
+      "releasedAt": "2024-09-27",
+      "standard": true,
+      "arenaCards": 303,
+      "icon": "/set-icons/dsk.svg"
+    },
+    {
+      "code": "yblb",
+      "name": "Alchemy: Bloomburrow",
+      "releasedAt": "2024-08-20",
+      "standard": false,
+      "arenaCards": 30,
+      "icon": "/set-icons/yblb.svg"
+    },
+    {
+      "code": "blb",
+      "name": "Bloomburrow",
+      "releasedAt": "2024-08-02",
+      "standard": true,
+      "arenaCards": 306,
+      "icon": "/set-icons/blb.svg"
+    },
+    {
+      "code": "blc",
+      "name": "Bloomburrow Commander",
+      "releasedAt": "2024-08-02",
+      "standard": false,
+      "arenaCards": 25,
+      "icon": "/set-icons/blc.svg"
+    },
+    {
+      "code": "mh3",
+      "name": "Modern Horizons 3",
+      "releasedAt": "2024-06-14",
+      "standard": false,
+      "arenaCards": 336,
+      "icon": "/set-icons/mh3.svg"
+    },
+    {
+      "code": "m3c",
+      "name": "Modern Horizons 3 Commander",
+      "releasedAt": "2024-06-14",
+      "standard": false,
+      "arenaCards": 8,
+      "icon": "/set-icons/m3c.svg"
+    },
+    {
+      "code": "yotj",
+      "name": "Alchemy: Outlaws of Thunder Junction",
+      "releasedAt": "2024-05-07",
+      "standard": false,
+      "arenaCards": 30,
+      "icon": "/set-icons/yotj.svg"
+    },
+    {
+      "code": "otp",
+      "name": "Breaking News",
+      "releasedAt": "2024-04-19",
+      "standard": false,
+      "arenaCards": 65,
+      "icon": "/set-icons/otp.svg"
+    },
+    {
+      "code": "otj",
+      "name": "Outlaws of Thunder Junction",
+      "releasedAt": "2024-04-19",
+      "standard": true,
+      "arenaCards": 287,
+      "icon": "/set-icons/otj.svg"
+    },
+    {
+      "code": "otc",
+      "name": "Outlaws of Thunder Junction Commander",
+      "releasedAt": "2024-04-19",
+      "standard": false,
+      "arenaCards": 4,
+      "icon": "/set-icons/otc.svg"
+    },
+    {
+      "code": "big",
+      "name": "The Big Score",
+      "releasedAt": "2024-04-19",
+      "standard": true,
+      "arenaCards": 30,
+      "icon": "/set-icons/big.svg"
+    },
+    {
+      "code": "ymkm",
+      "name": "Alchemy: Murders at Karlov Manor",
+      "releasedAt": "2024-03-05",
+      "standard": false,
+      "arenaCards": 30,
+      "icon": "/set-icons/ymkm.svg"
+    },
+    {
+      "code": "clu",
+      "name": "Ravnica: Clue Edition",
+      "releasedAt": "2024-02-23",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/clu.svg"
+    },
+    {
+      "code": "mkm",
+      "name": "Murders at Karlov Manor",
+      "releasedAt": "2024-02-09",
+      "standard": true,
+      "arenaCards": 301,
+      "icon": "/set-icons/mkm.svg"
+    },
+    {
+      "code": "ylci",
+      "name": "Alchemy: Ixalan",
+      "releasedAt": "2023-12-05",
+      "standard": false,
+      "arenaCards": 31,
+      "icon": "/set-icons/ylci.svg"
+    },
+    {
+      "code": "spg",
+      "name": "Special Guests",
+      "releasedAt": "2023-11-17",
+      "standard": false,
+      "arenaCards": 125,
+      "icon": "/set-icons/spg.svg"
+    },
+    {
+      "code": "lci",
+      "name": "The Lost Caverns of Ixalan",
+      "releasedAt": "2023-11-17",
+      "standard": true,
+      "arenaCards": 303,
+      "icon": "/set-icons/lci.svg"
+    },
+    {
+      "code": "lcc",
+      "name": "The Lost Caverns of Ixalan Commander",
+      "releasedAt": "2023-11-17",
+      "standard": false,
+      "arenaCards": 4,
+      "icon": "/set-icons/lcc.svg"
+    },
+    {
+      "code": "ywoe",
+      "name": "Alchemy: Wilds of Eldraine",
+      "releasedAt": "2023-10-10",
+      "standard": false,
+      "arenaCards": 31,
+      "icon": "/set-icons/ywoe.svg"
+    },
+    {
+      "code": "woe",
+      "name": "Wilds of Eldraine",
+      "releasedAt": "2023-09-08",
+      "standard": true,
+      "arenaCards": 292,
+      "icon": "/set-icons/woe.svg"
+    },
+    {
+      "code": "wot",
+      "name": "Wilds of Eldraine: Enchanting Tales",
+      "releasedAt": "2023-09-08",
+      "standard": false,
+      "arenaCards": 83,
+      "icon": "/set-icons/wot.svg"
+    },
+    {
+      "code": "cmm",
+      "name": "Commander Masters",
+      "releasedAt": "2023-08-04",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/cmm.svg"
+    },
+    {
+      "code": "ea3",
+      "name": "Explorer Anthology 3",
+      "releasedAt": "2023-07-18",
+      "standard": false,
+      "arenaCards": 25,
+      "icon": "/set-icons/ea3.svg"
+    },
+    {
+      "code": "ha7",
+      "name": "Historic Anthology 7",
+      "releasedAt": "2023-07-18",
+      "standard": false,
+      "arenaCards": 25,
+      "icon": "/set-icons/ha7.svg"
+    },
+    {
+      "code": "ltc",
+      "name": "Tales of Middle-earth Commander",
+      "releasedAt": "2023-06-23",
+      "standard": false,
+      "arenaCards": 41,
+      "icon": "/set-icons/ltc.svg"
+    },
+    {
+      "code": "ltr",
+      "name": "The Lord of the Rings: Tales of Middle-earth",
+      "releasedAt": "2023-06-23",
+      "standard": false,
+      "arenaCards": 316,
+      "icon": "/set-icons/ltr.svg"
+    },
+    {
+      "code": "mat",
+      "name": "March of the Machine: The Aftermath",
+      "releasedAt": "2023-05-12",
+      "standard": false,
+      "arenaCards": 51,
+      "icon": "/set-icons/mat.svg"
+    },
+    {
+      "code": "mom",
+      "name": "March of the Machine",
+      "releasedAt": "2023-04-21",
+      "standard": false,
+      "arenaCards": 307,
+      "icon": "/set-icons/mom.svg"
+    },
+    {
+      "code": "moc",
+      "name": "March of the Machine Commander",
+      "releasedAt": "2023-04-21",
+      "standard": false,
+      "arenaCards": 4,
+      "icon": "/set-icons/moc.svg"
+    },
+    {
+      "code": "mul",
+      "name": "Multiverse Legends",
+      "releasedAt": "2023-04-21",
+      "standard": false,
+      "arenaCards": 132,
+      "icon": "/set-icons/mul.svg"
+    },
+    {
+      "code": "sis",
+      "name": "Shadows of the Past",
+      "releasedAt": "2023-03-21",
+      "standard": false,
+      "arenaCards": 76,
+      "icon": "/set-icons/sis.svg"
+    },
+    {
+      "code": "sir",
+      "name": "Shadows over Innistrad Remastered",
+      "releasedAt": "2023-03-21",
+      "standard": false,
+      "arenaCards": 294,
+      "icon": "/set-icons/sir.svg"
+    },
+    {
+      "code": "yone",
+      "name": "Alchemy: Phyrexia",
+      "releasedAt": "2023-02-28",
+      "standard": false,
+      "arenaCards": 31,
+      "icon": "/set-icons/yone.svg"
+    },
+    {
+      "code": "one",
+      "name": "Phyrexia: All Will Be One",
+      "releasedAt": "2023-02-10",
+      "standard": false,
+      "arenaCards": 288,
+      "icon": "/set-icons/one.svg"
+    },
+    {
+      "code": "onc",
+      "name": "Phyrexia: All Will Be One Commander",
+      "releasedAt": "2023-02-10",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/onc.svg"
+    },
+    {
+      "code": "dmr",
+      "name": "Dominaria Remastered",
+      "releasedAt": "2023-01-13",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/dmr.svg"
+    },
+    {
+      "code": "ybro",
+      "name": "Alchemy: The Brothers' War",
+      "releasedAt": "2022-12-13",
+      "standard": false,
+      "arenaCards": 31,
+      "icon": "/set-icons/ybro.svg"
+    },
+    {
+      "code": "ea2",
+      "name": "Explorer Anthology 2",
+      "releasedAt": "2022-12-13",
+      "standard": false,
+      "arenaCards": 25,
+      "icon": "/set-icons/ea2.svg"
+    },
+    {
+      "code": "bro",
+      "name": "The Brothers' War",
+      "releasedAt": "2022-11-18",
+      "standard": false,
+      "arenaCards": 322,
+      "icon": "/set-icons/bro.svg"
+    },
+    {
+      "code": "brr",
+      "name": "The Brothers' War Retro Artifacts",
+      "releasedAt": "2022-11-18",
+      "standard": false,
+      "arenaCards": 126,
+      "icon": "/set-icons/brr.svg"
+    },
+    {
+      "code": "unf",
+      "name": "Unfinity",
+      "releasedAt": "2022-10-07",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/unf.svg"
+    },
+    {
+      "code": "ydmu",
+      "name": "Alchemy: Dominaria",
+      "releasedAt": "2022-10-05",
+      "standard": false,
+      "arenaCards": 39,
+      "icon": "/set-icons/ydmu.svg"
+    },
+    {
+      "code": "dmu",
+      "name": "Dominaria United",
+      "releasedAt": "2022-09-09",
+      "standard": false,
+      "arenaCards": 406,
+      "icon": "/set-icons/dmu.svg"
+    },
+    {
+      "code": "dmc",
+      "name": "Dominaria United Commander",
+      "releasedAt": "2022-09-09",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/dmc.svg"
+    },
+    {
+      "code": "ea1",
+      "name": "Explorer Anthology 1",
+      "releasedAt": "2022-07-28",
+      "standard": false,
+      "arenaCards": 20,
+      "icon": "/set-icons/ea1.svg"
+    },
+    {
+      "code": "ha6",
+      "name": "Historic Anthology 6",
+      "releasedAt": "2022-07-28",
+      "standard": false,
+      "arenaCards": 20,
+      "icon": "/set-icons/ha6.svg"
+    },
+    {
+      "code": "2x2",
+      "name": "Double Masters 2022",
+      "releasedAt": "2022-07-08",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/2x2.svg"
+    },
+    {
+      "code": "hbg",
+      "name": "Alchemy Horizons: Baldur's Gate",
+      "releasedAt": "2022-07-07",
+      "standard": false,
+      "arenaCards": 436,
+      "icon": "/set-icons/hbg.svg"
+    },
+    {
+      "code": "clb",
+      "name": "Commander Legends: Battle for Baldur's Gate",
+      "releasedAt": "2022-06-10",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/clb.svg"
+    },
+    {
+      "code": "ysnc",
+      "name": "Alchemy: New Capenna",
+      "releasedAt": "2022-06-02",
+      "standard": false,
+      "arenaCards": 30,
+      "icon": "/set-icons/ysnc.svg"
+    },
+    {
+      "code": "snc",
+      "name": "Streets of New Capenna",
+      "releasedAt": "2022-04-29",
+      "standard": false,
+      "arenaCards": 477,
+      "icon": "/set-icons/snc.svg"
+    },
+    {
+      "code": "yneo",
+      "name": "Alchemy: Kamigawa",
+      "releasedAt": "2022-03-17",
+      "standard": false,
+      "arenaCards": 30,
+      "icon": "/set-icons/yneo.svg"
+    },
+    {
+      "code": "neo",
+      "name": "Kamigawa: Neon Dynasty",
+      "releasedAt": "2022-02-18",
+      "standard": false,
+      "arenaCards": 457,
+      "icon": "/set-icons/neo.svg"
+    },
+    {
+      "code": "ymid",
+      "name": "Alchemy: Innistrad",
+      "releasedAt": "2021-12-09",
+      "standard": false,
+      "arenaCards": 63,
+      "icon": "/set-icons/ymid.svg"
+    },
+    {
+      "code": "vow",
+      "name": "Innistrad: Crimson Vow",
+      "releasedAt": "2021-11-19",
+      "standard": false,
+      "arenaCards": 371,
+      "icon": "/set-icons/vow.svg"
+    },
+    {
+      "code": "mid",
+      "name": "Innistrad: Midnight Hunt",
+      "releasedAt": "2021-09-24",
+      "standard": false,
+      "arenaCards": 345,
+      "icon": "/set-icons/mid.svg"
+    },
+    {
+      "code": "j21",
+      "name": "Jumpstart: Historic Horizons",
+      "releasedAt": "2021-08-26",
+      "standard": false,
+      "arenaCards": 389,
+      "icon": "/set-icons/j21.svg"
+    },
+    {
+      "code": "afr",
+      "name": "Adventures in the Forgotten Realms",
+      "releasedAt": "2021-07-23",
+      "standard": false,
+      "arenaCards": 387,
+      "icon": "/set-icons/afr.svg"
+    },
+    {
+      "code": "mh2",
+      "name": "Modern Horizons 2",
+      "releasedAt": "2021-06-18",
+      "standard": false,
+      "arenaCards": 18,
+      "icon": "/set-icons/mh2.svg"
+    },
+    {
+      "code": "ha5",
+      "name": "Historic Anthology 5",
+      "releasedAt": "2021-05-27",
+      "standard": false,
+      "arenaCards": 25,
+      "icon": "/set-icons/ha5.svg"
+    },
+    {
+      "code": "c21",
+      "name": "Commander 2021",
+      "releasedAt": "2021-04-23",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/c21.svg"
+    },
+    {
+      "code": "sta",
+      "name": "Strixhaven Mystical Archive",
+      "releasedAt": "2021-04-23",
+      "standard": false,
+      "arenaCards": 126,
+      "icon": "/set-icons/sta.svg"
+    },
+    {
+      "code": "stx",
+      "name": "Strixhaven: School of Mages",
+      "releasedAt": "2021-04-23",
+      "standard": false,
+      "arenaCards": 307,
+      "icon": "/set-icons/stx.svg"
+    },
+    {
+      "code": "ha4",
+      "name": "Historic Anthology 4",
+      "releasedAt": "2021-03-11",
+      "standard": false,
+      "arenaCards": 25,
+      "icon": "/set-icons/ha4.svg"
+    },
+    {
+      "code": "khm",
+      "name": "Kaldheim",
+      "releasedAt": "2021-02-05",
+      "standard": false,
+      "arenaCards": 378,
+      "icon": "/set-icons/khm.svg"
+    },
+    {
+      "code": "cmr",
+      "name": "Commander Legends",
+      "releasedAt": "2020-11-20",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/cmr.svg"
+    },
+    {
+      "code": "klr",
+      "name": "Kaladesh Remastered",
+      "releasedAt": "2020-11-12",
+      "standard": false,
+      "arenaCards": 302,
+      "icon": "/set-icons/klr.svg"
+    },
+    {
+      "code": "znr",
+      "name": "Zendikar Rising",
+      "releasedAt": "2020-09-25",
+      "standard": false,
+      "arenaCards": 335,
+      "icon": "/set-icons/znr.svg"
+    },
+    {
+      "code": "akr",
+      "name": "Amonkhet Remastered",
+      "releasedAt": "2020-08-13",
+      "standard": false,
+      "arenaCards": 339,
+      "icon": "/set-icons/akr.svg"
+    },
+    {
+      "code": "anb",
+      "name": "Arena Beginner Set",
+      "releasedAt": "2020-08-13",
+      "standard": false,
+      "arenaCards": 118,
+      "icon": "/set-icons/anb.svg"
+    },
+    {
+      "code": "2xm",
+      "name": "Double Masters",
+      "releasedAt": "2020-08-07",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/2xm.svg"
+    },
+    {
+      "code": "jmp",
+      "name": "Jumpstart",
+      "releasedAt": "2020-07-17",
+      "standard": false,
+      "arenaCards": 476,
+      "icon": "/set-icons/jmp.svg"
+    },
+    {
+      "code": "ajmp",
+      "name": "Jumpstart Arena Exclusives",
+      "releasedAt": "2020-07-17",
+      "standard": false,
+      "arenaCards": 18,
+      "icon": "/set-icons/ajmp.svg"
+    },
+    {
+      "code": "m21",
+      "name": "Core Set 2021",
+      "releasedAt": "2020-07-03",
+      "standard": false,
+      "arenaCards": 340,
+      "icon": "/set-icons/m21.svg"
+    },
+    {
+      "code": "ha3",
+      "name": "Historic Anthology 3",
+      "releasedAt": "2020-05-21",
+      "standard": false,
+      "arenaCards": 27,
+      "icon": "/set-icons/ha3.svg"
+    },
+    {
+      "code": "iko",
+      "name": "Ikoria: Lair of Behemoths",
+      "releasedAt": "2020-04-24",
+      "standard": false,
+      "arenaCards": 335,
+      "icon": "/set-icons/iko.svg"
+    },
+    {
+      "code": "ha2",
+      "name": "Historic Anthology 2",
+      "releasedAt": "2020-03-12",
+      "standard": false,
+      "arenaCards": 25,
+      "icon": "/set-icons/ha2.svg"
+    },
+    {
+      "code": "thb",
+      "name": "Theros Beyond Death",
+      "releasedAt": "2020-01-24",
+      "standard": false,
+      "arenaCards": 303,
+      "icon": "/set-icons/thb.svg"
+    },
+    {
+      "code": "ha1",
+      "name": "Historic Anthology 1",
+      "releasedAt": "2019-11-21",
+      "standard": false,
+      "arenaCards": 20,
+      "icon": "/set-icons/ha1.svg"
+    },
+    {
+      "code": "eld",
+      "name": "Throne of Eldraine",
+      "releasedAt": "2019-10-04",
+      "standard": false,
+      "arenaCards": 301,
+      "icon": "/set-icons/eld.svg"
+    },
+    {
+      "code": "m20",
+      "name": "Core Set 2020",
+      "releasedAt": "2019-07-12",
+      "standard": false,
+      "arenaCards": 346,
+      "icon": "/set-icons/m20.svg"
+    },
+    {
+      "code": "mh1",
+      "name": "Modern Horizons",
+      "releasedAt": "2019-06-14",
+      "standard": false,
+      "arenaCards": 3,
+      "icon": "/set-icons/mh1.svg"
+    },
+    {
+      "code": "war",
+      "name": "War of the Spark",
+      "releasedAt": "2019-05-03",
+      "standard": false,
+      "arenaCards": 312,
+      "icon": "/set-icons/war.svg"
+    },
+    {
+      "code": "rna",
+      "name": "Ravnica Allegiance",
+      "releasedAt": "2019-01-25",
+      "standard": false,
+      "arenaCards": 273,
+      "icon": "/set-icons/rna.svg"
+    },
+    {
+      "code": "uma",
+      "name": "Ultimate Masters",
+      "releasedAt": "2018-12-07",
+      "standard": false,
+      "arenaCards": 5,
+      "icon": "/set-icons/uma.svg"
+    },
+    {
+      "code": "g18",
+      "name": "M19 Gift Pack",
+      "releasedAt": "2018-11-16",
+      "standard": false,
+      "arenaCards": 5,
+      "icon": "/set-icons/g18.svg"
+    },
+    {
+      "code": "grn",
+      "name": "Guilds of Ravnica",
+      "releasedAt": "2018-10-05",
+      "standard": false,
+      "arenaCards": 273,
+      "icon": "/set-icons/grn.svg"
+    },
+    {
+      "code": "c18",
+      "name": "Commander 2018",
+      "releasedAt": "2018-08-10",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/c18.svg"
+    },
+    {
+      "code": "ana",
+      "name": "Arena New Player Experience",
+      "releasedAt": "2018-07-14",
+      "standard": false,
+      "arenaCards": 49,
+      "icon": "/set-icons/ana.svg"
+    },
+    {
+      "code": "oana",
+      "name": "Arena New Player Experience Cards",
+      "releasedAt": "2018-07-14",
+      "standard": false,
+      "arenaCards": 14,
+      "icon": "/set-icons/oana.svg"
+    },
+    {
+      "code": "xana",
+      "name": "Arena New Player Experience Extras",
+      "releasedAt": "2018-07-14",
+      "standard": false,
+      "arenaCards": 20,
+      "icon": "/set-icons/xana.svg"
+    },
+    {
+      "code": "pana",
+      "name": "MTG Arena Promos",
+      "releasedAt": "2018-07-14",
+      "standard": false,
+      "arenaCards": 83,
+      "icon": "/set-icons/pana.svg"
+    },
+    {
+      "code": "m19",
+      "name": "Core Set 2019",
+      "releasedAt": "2018-07-13",
+      "standard": false,
+      "arenaCards": 314,
+      "icon": "/set-icons/m19.svg"
+    },
+    {
+      "code": "dom",
+      "name": "Dominaria",
+      "releasedAt": "2018-04-27",
+      "standard": false,
+      "arenaCards": 280,
+      "icon": "/set-icons/dom.svg"
+    },
+    {
+      "code": "pdom",
+      "name": "Dominaria Promos",
+      "releasedAt": "2018-04-27",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/pdom.svg"
+    },
+    {
+      "code": "ddu",
+      "name": "Duel Decks: Elves vs. Inventors",
+      "releasedAt": "2018-04-06",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/ddu.svg"
+    },
+    {
+      "code": "rix",
+      "name": "Rivals of Ixalan",
+      "releasedAt": "2018-01-19",
+      "standard": false,
+      "arenaCards": 205,
+      "icon": "/set-icons/rix.svg"
+    },
+    {
+      "code": "ima",
+      "name": "Iconic Masters",
+      "releasedAt": "2017-11-17",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/ima.svg"
+    },
+    {
+      "code": "xln",
+      "name": "Ixalan",
+      "releasedAt": "2017-09-29",
+      "standard": false,
+      "arenaCards": 289,
+      "icon": "/set-icons/xln.svg"
+    },
+    {
+      "code": "hou",
+      "name": "Hour of Devastation",
+      "releasedAt": "2017-07-14",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/hou.svg"
+    },
+    {
+      "code": "akh",
+      "name": "Amonkhet",
+      "releasedAt": "2017-04-28",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/akh.svg"
+    },
+    {
+      "code": "aer",
+      "name": "Aether Revolt",
+      "releasedAt": "2017-01-20",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/aer.svg"
+    },
+    {
+      "code": "c16",
+      "name": "Commander 2016",
+      "releasedAt": "2016-11-11",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/c16.svg"
+    },
+    {
+      "code": "kld",
+      "name": "Kaladesh",
+      "releasedAt": "2016-09-30",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/kld.svg"
+    },
+    {
+      "code": "soi",
+      "name": "Shadows over Innistrad",
+      "releasedAt": "2016-04-08",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/soi.svg"
+    },
+    {
+      "code": "ogw",
+      "name": "Oath of the Gatewatch",
+      "releasedAt": "2016-01-22",
+      "standard": false,
+      "arenaCards": 7,
+      "icon": "/set-icons/ogw.svg"
+    },
+    {
+      "code": "bfz",
+      "name": "Battle for Zendikar",
+      "releasedAt": "2015-10-02",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/bfz.svg"
+    },
+    {
+      "code": "ori",
+      "name": "Magic Origins",
+      "releasedAt": "2015-07-17",
+      "standard": false,
+      "arenaCards": 3,
+      "icon": "/set-icons/ori.svg"
+    },
+    {
+      "code": "dtk",
+      "name": "Dragons of Tarkir",
+      "releasedAt": "2015-03-27",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/dtk.svg"
+    },
+    {
+      "code": "gvl",
+      "name": "Duel Decks Anthology: Garruk vs. Liliana",
+      "releasedAt": "2014-12-05",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/gvl.svg"
+    },
+    {
+      "code": "ktk",
+      "name": "Khans of Tarkir",
+      "releasedAt": "2014-09-26",
+      "standard": false,
+      "arenaCards": 261,
+      "icon": "/set-icons/ktk.svg"
+    },
+    {
+      "code": "vma",
+      "name": "Vintage Masters",
+      "releasedAt": "2014-06-16",
+      "standard": false,
+      "arenaCards": 5,
+      "icon": "/set-icons/vma.svg"
+    },
+    {
+      "code": "jou",
+      "name": "Journey into Nyx",
+      "releasedAt": "2014-05-02",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/jou.svg"
+    },
+    {
+      "code": "c13",
+      "name": "Commander 2013",
+      "releasedAt": "2013-11-01",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/c13.svg"
+    },
+    {
+      "code": "ddl",
+      "name": "Duel Decks: Heroes vs. Monsters",
+      "releasedAt": "2013-09-06",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/ddl.svg"
+    },
+    {
+      "code": "m14",
+      "name": "Magic 2014",
+      "releasedAt": "2013-07-19",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/m14.svg"
+    },
+    {
+      "code": "dgm",
+      "name": "Dragon's Maze",
+      "releasedAt": "2013-05-03",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/dgm.svg"
+    },
+    {
+      "code": "gtc",
+      "name": "Gatecrash",
+      "releasedAt": "2013-02-01",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/gtc.svg"
+    },
+    {
+      "code": "rtr",
+      "name": "Return to Ravnica",
+      "releasedAt": "2012-10-05",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/rtr.svg"
+    },
+    {
+      "code": "m13",
+      "name": "Magic 2013",
+      "releasedAt": "2012-07-13",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/m13.svg"
+    },
+    {
+      "code": "dka",
+      "name": "Dark Ascension",
+      "releasedAt": "2012-02-03",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/dka.svg"
+    },
+    {
+      "code": "isd",
+      "name": "Innistrad",
+      "releasedAt": "2011-09-30",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/isd.svg"
+    },
+    {
+      "code": "m12",
+      "name": "Magic 2012",
+      "releasedAt": "2011-07-15",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/m12.svg"
+    },
+    {
+      "code": "mbs",
+      "name": "Mirrodin Besieged",
+      "releasedAt": "2011-02-04",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/mbs.svg"
+    },
+    {
+      "code": "som",
+      "name": "Scars of Mirrodin",
+      "releasedAt": "2010-10-01",
+      "standard": false,
+      "arenaCards": 3,
+      "icon": "/set-icons/som.svg"
+    },
+    {
+      "code": "m11",
+      "name": "Magic 2011",
+      "releasedAt": "2010-07-16",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/m11.svg"
+    },
+    {
+      "code": "wwk",
+      "name": "Worldwake",
+      "releasedAt": "2010-02-05",
+      "standard": false,
+      "arenaCards": 6,
+      "icon": "/set-icons/wwk.svg"
+    },
+    {
+      "code": "zen",
+      "name": "Zendikar",
+      "releasedAt": "2009-10-02",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/zen.svg"
+    },
+    {
+      "code": "arb",
+      "name": "Alara Reborn",
+      "releasedAt": "2009-04-30",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/arb.svg"
+    },
+    {
+      "code": "eve",
+      "name": "Eventide",
+      "releasedAt": "2008-07-25",
+      "standard": false,
+      "arenaCards": 5,
+      "icon": "/set-icons/eve.svg"
+    },
+    {
+      "code": "shm",
+      "name": "Shadowmoor",
+      "releasedAt": "2008-05-02",
+      "standard": false,
+      "arenaCards": 11,
+      "icon": "/set-icons/shm.svg"
+    },
+    {
+      "code": "mor",
+      "name": "Morningtide",
+      "releasedAt": "2008-02-01",
+      "standard": false,
+      "arenaCards": 9,
+      "icon": "/set-icons/mor.svg"
+    },
+    {
+      "code": "lrw",
+      "name": "Lorwyn",
+      "releasedAt": "2007-10-12",
+      "standard": false,
+      "arenaCards": 19,
+      "icon": "/set-icons/lrw.svg"
+    },
+    {
+      "code": "fut",
+      "name": "Future Sight",
+      "releasedAt": "2007-05-04",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/fut.svg"
+    },
+    {
+      "code": "dis",
+      "name": "Dissension",
+      "releasedAt": "2006-05-05",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/dis.svg"
+    },
+    {
+      "code": "rav",
+      "name": "Ravnica: City of Guilds",
+      "releasedAt": "2005-10-07",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/rav.svg"
+    },
+    {
+      "code": "sok",
+      "name": "Saviors of Kamigawa",
+      "releasedAt": "2005-06-03",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/sok.svg"
+    },
+    {
+      "code": "5dn",
+      "name": "Fifth Dawn",
+      "releasedAt": "2004-06-04",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/5dn.svg"
+    },
+    {
+      "code": "mrd",
+      "name": "Mirrodin",
+      "releasedAt": "2003-10-02",
+      "standard": false,
+      "arenaCards": 4,
+      "icon": "/set-icons/mrd.svg"
+    },
+    {
+      "code": "scg",
+      "name": "Scourge",
+      "releasedAt": "2003-05-26",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/scg.svg"
+    },
+    {
+      "code": "ons",
+      "name": "Onslaught",
+      "releasedAt": "2002-10-07",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/ons.svg"
+    },
+    {
+      "code": "prm",
+      "name": "Magic Online Promos",
+      "releasedAt": "2002-06-24",
+      "standard": false,
+      "arenaCards": 3,
+      "icon": "/set-icons/prm.svg"
+    },
+    {
+      "code": "ody",
+      "name": "Odyssey",
+      "releasedAt": "2001-10-01",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/ody.svg"
+    },
+    {
+      "code": "apc",
+      "name": "Apocalypse",
+      "releasedAt": "2001-06-04",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/apc.svg"
+    },
+    {
+      "code": "nem",
+      "name": "Nemesis",
+      "releasedAt": "2000-02-14",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/nem.svg"
+    },
+    {
+      "code": "ulg",
+      "name": "Urza's Legacy",
+      "releasedAt": "1999-02-15",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/ulg.svg"
+    },
+    {
+      "code": "exo",
+      "name": "Exodus",
+      "releasedAt": "1998-06-15",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/exo.svg"
+    },
+    {
+      "code": "mir",
+      "name": "Mirage",
+      "releasedAt": "1996-10-08",
+      "standard": false,
+      "arenaCards": 2,
+      "icon": "/set-icons/mir.svg"
+    },
+    {
+      "code": "ice",
+      "name": "Ice Age",
+      "releasedAt": "1995-06-03",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/ice.svg"
+    },
+    {
+      "code": "fem",
+      "name": "Fallen Empires",
+      "releasedAt": "1994-11-01",
+      "standard": false,
+      "arenaCards": 1,
+      "icon": "/set-icons/fem.svg"
+    }
+  ]
+}
