@@ -4,7 +4,9 @@ import { Readable } from 'node:stream';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
 const ROOT = new URL('../', import.meta.url);
-const source = JSON.parse((await readFile(new URL('data/mtga-collection.json', ROOT), 'utf8')).replace(/^\uFEFF/, ''));
+const inputPath = process.env.MTGA_COLLECTION_INPUT || new URL('data/mtga-collection.json', ROOT);
+const outputPath = process.env.MTGA_CARDS_OUTPUT || new URL('public/data/cards.json', ROOT);
+const source = JSON.parse((await readFile(inputPath, 'utf8')).replace(/^\uFEFF/, ''));
 const owned = new Map(source.cards.map((card) => [Number(card.grpId), Number(card.owned)]));
 
 console.log(`Looking up ${owned.size.toLocaleString()} Arena card IDs in Scryfall bulk data…`);
@@ -48,5 +50,5 @@ const output = {
 };
 
 await mkdir(new URL('public/data/', ROOT), { recursive: true });
-await writeFile(new URL('public/data/cards.json', ROOT), JSON.stringify(output));
+await writeFile(outputPath, JSON.stringify(output));
 console.log(`Wrote ${cards.length.toLocaleString()} cards; ${missing.length} Arena IDs were not present in Scryfall.`);

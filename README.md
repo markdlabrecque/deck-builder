@@ -140,6 +140,22 @@ and the set legend's catalog and icons.
 
 ## Refresh card metadata
 
+On the local Linux setup, leave Arena logged in on its home screen and run:
+
+```bash
+mtga-collection-update
+```
+
+This saves per-account exports, replaces `data/mtga-collection.json` with the
+current account's ownership, and refreshes `public/data/cards.json` from Scryfall.
+It does not commit or push. Review and commit both files, then push to `main` to
+deploy GitHub Pages. Use `--export-only` to save snapshots without changing this
+project, or `--project-dir /path/to/deck-builder` to target another checkout.
+The command is installed locally in `~/.local/bin`; it is not shipped by npm.
+Browser-uploaded collections still override the bundled data.
+
+To refresh metadata from the existing source JSON without exporting Arena:
+
 ```bash
 npm run data:refresh
 ```
