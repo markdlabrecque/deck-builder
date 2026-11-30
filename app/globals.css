@@ -139,6 +139,8 @@ input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px;
 @media (max-width: 520px) { .collection-upload-row { align-items: flex-start; flex-direction: column; gap: 12px; }.collection-upload-row > button { width: 100%; } }
 .eyebrow { margin: 0 0 6px; font-size: .75rem; font-weight: 600; color: var(--subtle); letter-spacing: .12em; }
 .collection-heading h1 { margin: 0; font-size: 2.55rem; line-height: 1.12; font-weight: 620; letter-spacing: -.055em; }
+.collection-summary { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.collection-updated { margin: 0; color: var(--muted); font-size: .8125rem; line-height: 1.5; text-align: right; }
 .collection-stats { display: flex; gap: 28px; margin: 0; }
 .collection-stats div { display: flex; flex-direction: column-reverse; align-items: flex-end; gap: 1px; }
 .collection-stats dt { font-size: .75rem; color: var(--subtle); }
@@ -284,6 +286,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px;
 @media (max-width: 600px) {
   .topbar { height: 60px; padding: 0 16px; gap: 16px; }.brand { font-size: 1.5rem; }.brand-mark { width: 31px; height: 31px; border-radius: 8px; }.header-divider, .header-location, .local-label { display: none; }
   .collection-main { padding: 24px 16px 0; }.collection-heading { align-items: flex-start; flex-direction: column; gap: 20px; margin-bottom: 22px; }.collection-heading h1 { font-size: 2.25rem; }
+  .collection-summary { width: 100%; }
   .collection-stats { width: 100%; gap: 16px; }.collection-stats div { flex-direction: row-reverse; align-items: baseline; gap: 6px; }.collection-stats dd { font-size: 1.125rem; }.collection-stats dt { font-size: .75rem; }.collection-stats div:last-child { margin-left: auto; }
   .search-box { padding: 0 10px; gap: 8px; }.search-box input { font-size: .875rem; }.search-box kbd { display: none; }.mobile-filter-button { padding: 9px; font-size: .8125rem; }.mobile-filter-button svg { width: 16px; }
   .browse-toolbar { gap: 8px; padding: 14px 0; align-items: start; }.quick-filters { gap: 2px; }.quick-filters button { padding: 6px 7px; font-size: .8125rem; }.view-switch { margin-top: 1px; }.view-switch button { width: 27px; height: 27px; }

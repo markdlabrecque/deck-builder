@@ -21,6 +21,8 @@ type MultiFilter = 'colors' | 'rarities' | 'types' | 'properties';
 export default function Home() {
   const collectionStore = useCollection();
   const { collection, error } = collectionStore;
+  const collectionUpdatedAt = collection?.generatedAt ? new Date(collection.generatedAt) : null;
+  const validUpdatedAt = collectionUpdatedAt && Number.isFinite(collectionUpdatedAt.getTime()) ? collectionUpdatedAt : null;
   const deckStore = useDecks(collectionStore.catalog);
   const [mode, setMode] = useState<'collection' | 'decks'>('collection');
   const scrollPositions = useRef({ collection: 0, decks: 0 });
@@ -157,7 +159,10 @@ export default function Home() {
         <main id="collection" className="collection-main" inert={mobileFilters}>
           <section className="collection-heading">
             <div><p className="eyebrow">YOUR CARD LIBRARY</p><h1>Collection<span className="title-period">.</span></h1></div>
-            <dl className="collection-stats"><div><dt>Unique cards</dt><dd>{collection ? stats.unique.toLocaleString() : '—'}</dd></div><div><dt>Total copies</dt><dd>{collection ? stats.copies.toLocaleString() : '—'}</dd></div><div><dt>Sets</dt><dd>{collection ? stats.sets : '—'}</dd></div></dl>
+            <div className="collection-summary">
+              <dl className="collection-stats"><div><dt>Unique cards</dt><dd>{collection ? stats.unique.toLocaleString() : '—'}</dd></div><div><dt>Total copies</dt><dd>{collection ? stats.copies.toLocaleString() : '—'}</dd></div><div><dt>Sets</dt><dd>{collection ? stats.sets : '—'}</dd></div></dl>
+              {validUpdatedAt && <p className="collection-updated">Collection last updated: <time dateTime={validUpdatedAt.toISOString()}>{validUpdatedAt.toLocaleString(undefined, { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })}</time></p>}
+            </div>
           </section>
 
           <DeckStorageNotice store={deckStore} />
