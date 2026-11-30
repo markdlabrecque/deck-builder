@@ -395,6 +395,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px;
 .deck-page-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
 .deck-page-heading h1 { margin: 0 0 10px; font-size: 2.55rem; font-weight: 620; letter-spacing: -.055em; line-height: 1.12; }
 .deck-save-status { color: #9eb5a8; font-size: .875rem; }.deck-save-status.has-warning { color: #ebbb79; }
+.deck-collection-updated { margin: 8px 0 0; color: var(--muted); font-size: .8125rem; line-height: 1.5; }
 .deck-backup-actions, .deck-warning-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .deck-backup-actions button { min-height: 44px; }
 .deck-workspace { display: grid; grid-template-columns: 260px minmax(0, 1fr); align-items: start; gap: 28px; }

@@ -69,12 +69,14 @@ export function AddToDeck({ card, store }: { card: Card; store: DeckStore }) {
   </div>;
 }
 
-export function DeckBuilder({ store, cards, loading, browse, inspect }: { store: DeckStore; cards: Card[]; loading: boolean; browse: () => void; inspect: (card: Card) => void }) {
+export function DeckBuilder({ store, cards, loading, collectionUpdatedAt, browse, inspect }: { store: DeckStore; cards: Card[]; loading: boolean; collectionUpdatedAt: string | null; browse: () => void; inspect: (card: Card) => void }) {
   const upload = useRef<HTMLInputElement>(null);
   const [feedback, setFeedback] = useState('');
   const [importing, setImporting] = useState(false);
   const byId = useMemo(() => new Map(cards.map(card => [card.arenaId, card])), [cards]);
   const deck = store.active;
+  const updatedAt = collectionUpdatedAt ? new Date(collectionUpdatedAt) : null;
+  const validUpdatedAt = updatedAt && Number.isFinite(updatedAt.getTime()) ? updatedAt : null;
   const stats = useMemo(() => deck ? getDeckStats(deck, byId) : null, [deck, byId]);
   const rows = deck?.cards.map(entry => ({ ...entry, card: byId.get(entry.arenaId) })) ?? [];
   const review = rows.filter(row => store.legalityIssue(row.arenaId) || store.countCopies(row.arenaId) > store.copyLimit(row.arenaId));
@@ -94,7 +96,9 @@ export function DeckBuilder({ store, cards, loading, browse, inspect }: { store:
   };
 
   return <main className="deck-builder">
-    <header className="deck-page-heading"><div><p className="eyebrow">YOUR DECK LIBRARY</p><h1>Deck builder<span className="title-period">.</span></h1><DeckStatus store={store} /></div><div className="deck-backup-actions">
+    <header className="deck-page-heading"><div><p className="eyebrow">YOUR DECK LIBRARY</p><h1>Deck builder<span className="title-period">.</span></h1><DeckStatus store={store} />
+      {validUpdatedAt && <p className="deck-collection-updated">Collection last updated: <time dateTime={validUpdatedAt.toISOString()}>{validUpdatedAt.toLocaleString(undefined, { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })}</time></p>}
+    </div><div className="deck-backup-actions">
       <button className="secondary-button" disabled={!store.library.decks.length} onClick={() => exportDecks(store)}>Export backup</button>
       <button className="secondary-button" disabled={!store.ready || store.blocked || importing} onClick={() => upload.current?.click()}>{importing ? 'Importing…' : 'Import backup'}</button>
       <input ref={upload} type="file" accept=".json,application/json" hidden aria-label="Import deck backup" onChange={event => void importFile(event.target.files?.[0])} />

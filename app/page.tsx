@@ -197,7 +197,7 @@ export default function Home() {
           <footer className="collection-footer"><p>Card data & imagery by <a href="https://scryfall.com" target="_blank" rel="noreferrer">Scryfall</a></p>{collection && <span>Updated {new Date(collection.sourceUpdatedAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })}</span>}</footer>
         </main>
       </div>
-      <div id="decks-panel" role="tabpanel" aria-labelledby="mode-decks" hidden={mode !== 'decks'}><DeckBuilder store={deckStore} cards={collectionStore.catalog} loading={!collection && !error} browse={() => switchMode('collection')} inspect={setSelected} /></div>
+      <div id="decks-panel" role="tabpanel" aria-labelledby="mode-decks" hidden={mode !== 'decks'}><DeckBuilder store={deckStore} cards={collectionStore.catalog} loading={!collection && !error} collectionUpdatedAt={collection?.generatedAt ?? null} browse={() => switchMode('collection')} inspect={setSelected} /></div>
       {selected && <CardDetails card={selected} close={() => setSelected(null)} activeDeckName={deckStore.active ? deckName(deckStore.active) : undefined} deckCount={deckStore.countCopies(selected.arenaId)} deckLimit={deckStore.copyLimit(selected.arenaId)} addDisabledReason={deckStore.addIssue(selected.arenaId)} addDisabled={deckStore.blocked || !!deckStore.addIssue(selected.arenaId)} removeDisabled={deckStore.blocked || deckStore.countCopies(selected.arenaId) === 0} onAdd={deckStore.active ? () => deckStore.adjust(deckStore.active!.id, selected.arenaId, 1) : undefined} onRemove={deckStore.active ? () => deckStore.removeCopy(deckStore.active!.id, selected.arenaId) : undefined} />}
       {showSetLegend && <SetLegend close={() => setShowSetLegend(false)} />}
     </div>
