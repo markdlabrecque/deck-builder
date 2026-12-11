@@ -1073,6 +1073,10 @@
       "owned": 1
     },
     {
+      "grpId": 96133,
+      "owned": 1
+    },
+    {
       "grpId": 92372,
       "owned": 1
     },
@@ -1650,7 +1654,7 @@
     },
     {
       "grpId": 105089,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 104984,
@@ -1670,11 +1674,11 @@
     },
     {
       "grpId": 105036,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 105057,
-      "owned": 1
+      "owned": 3
     },
     {
       "grpId": 105027,
@@ -1690,7 +1694,7 @@
     },
     {
       "grpId": 104995,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 105005,
@@ -1702,7 +1706,7 @@
     },
     {
       "grpId": 104980,
-      "owned": 2
+      "owned": 3
     },
     {
       "grpId": 105043,
@@ -1758,7 +1762,7 @@
     },
     {
       "grpId": 105053,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 104895,
@@ -1770,7 +1774,7 @@
     },
     {
       "grpId": 104896,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 104925,
@@ -1790,7 +1794,7 @@
     },
     {
       "grpId": 105081,
-      "owned": 2
+      "owned": 4
     },
     {
       "grpId": 105131,
@@ -1834,7 +1838,7 @@
     },
     {
       "grpId": 105066,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 105045,
@@ -1862,7 +1866,7 @@
     },
     {
       "grpId": 104899,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 105021,
@@ -1898,7 +1902,7 @@
     },
     {
       "grpId": 104936,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 105170,
@@ -1922,7 +1926,7 @@
     },
     {
       "grpId": 105076,
-      "owned": 2
+      "owned": 3
     },
     {
       "grpId": 104989,
@@ -1958,7 +1962,7 @@
     },
     {
       "grpId": 105063,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 104905,
@@ -1974,10 +1978,82 @@
     },
     {
       "grpId": 105142,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 105003,
+      "owned": 1
+    },
+    {
+      "grpId": 105163,
+      "owned": 1
+    },
+    {
+      "grpId": 104978,
+      "owned": 1
+    },
+    {
+      "grpId": 105041,
+      "owned": 1
+    },
+    {
+      "grpId": 104893,
+      "owned": 1
+    },
+    {
+      "grpId": 105143,
+      "owned": 1
+    },
+    {
+      "grpId": 105138,
+      "owned": 1
+    },
+    {
+      "grpId": 104976,
+      "owned": 1
+    },
+    {
+      "grpId": 104968,
+      "owned": 1
+    },
+    {
+      "grpId": 105016,
+      "owned": 1
+    },
+    {
+      "grpId": 105000,
+      "owned": 1
+    },
+    {
+      "grpId": 105147,
+      "owned": 1
+    },
+    {
+      "grpId": 105085,
+      "owned": 1
+    },
+    {
+      "grpId": 105042,
+      "owned": 1
+    },
+    {
+      "grpId": 105017,
+      "owned": 1
+    },
+    {
+      "grpId": 105062,
+      "owned": 1
+    },
+    {
+      "grpId": 105149,
+      "owned": 2
+    },
+    {
+      "grpId": 105031,
+      "owned": 1
+    },
+    {
+      "grpId": 105096,
       "owned": 1
     },
     {
@@ -2050,7 +2126,7 @@
     },
     {
       "grpId": 97996,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 97818,
@@ -2166,7 +2242,7 @@
     },
     {
       "grpId": 97904,
-      "owned": 2
+      "owned": 3
     },
     {
       "grpId": 97835,
@@ -2202,7 +2278,7 @@
     },
     {
       "grpId": 97827,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 97952,
@@ -2230,7 +2306,7 @@
     },
     {
       "grpId": 97976,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 97967,
@@ -2238,7 +2314,7 @@
     },
     {
       "grpId": 97966,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 97894,
@@ -2318,6 +2394,18 @@
     },
     {
       "grpId": 97968,
+      "owned": 1
+    },
+    {
+      "grpId": 97990,
+      "owned": 1
+    },
+    {
+      "grpId": 97939,
+      "owned": 1
+    },
+    {
+      "grpId": 97838,
       "owned": 1
     },
     {
@@ -4153,6 +4241,10 @@
       "owned": 1
     },
     {
+      "grpId": 102550,
+      "owned": 1
+    },
+    {
       "grpId": 90623,
       "owned": 1
     },
@@ -4322,6 +4414,10 @@
     },
     {
       "grpId": 107381,
+      "owned": 1
+    },
+    {
+      "grpId": 105387,
       "owned": 1
     },
     {
@@ -4682,7 +4778,7 @@
     },
     {
       "grpId": 103425,
-      "owned": 2
+      "owned": 3
     },
     {
       "grpId": 103542,
@@ -4702,11 +4798,11 @@
     },
     {
       "grpId": 103440,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 103457,
-      "owned": 2
+      "owned": 3
     },
     {
       "grpId": 103441,
@@ -4714,7 +4810,7 @@
     },
     {
       "grpId": 103564,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 103408,
@@ -4798,7 +4894,7 @@
     },
     {
       "grpId": 103508,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 103461,
@@ -4862,7 +4958,7 @@
     },
     {
       "grpId": 103436,
-      "owned": 1
+      "owned": 4
     },
     {
       "grpId": 103490,
@@ -4902,7 +4998,7 @@
     },
     {
       "grpId": 103377,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 103415,
@@ -4922,11 +5018,11 @@
     },
     {
       "grpId": 103539,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 103402,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 103480,
@@ -4942,10 +5038,66 @@
     },
     {
       "grpId": 103501,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 103487,
+      "owned": 1
+    },
+    {
+      "grpId": 103578,
+      "owned": 1
+    },
+    {
+      "grpId": 103579,
+      "owned": 1
+    },
+    {
+      "grpId": 103580,
+      "owned": 1
+    },
+    {
+      "grpId": 103581,
+      "owned": 1
+    },
+    {
+      "grpId": 103582,
+      "owned": 1
+    },
+    {
+      "grpId": 103397,
+      "owned": 1
+    },
+    {
+      "grpId": 103426,
+      "owned": 1
+    },
+    {
+      "grpId": 103413,
+      "owned": 1
+    },
+    {
+      "grpId": 103567,
+      "owned": 1
+    },
+    {
+      "grpId": 103380,
+      "owned": 1
+    },
+    {
+      "grpId": 103537,
+      "owned": 2
+    },
+    {
+      "grpId": 103449,
+      "owned": 1
+    },
+    {
+      "grpId": 103486,
+      "owned": 1
+    },
+    {
+      "grpId": 103468,
       "owned": 1
     },
     {
@@ -5010,6 +5162,34 @@
     },
     {
       "grpId": 101323,
+      "owned": 1
+    },
+    {
+      "grpId": 107783,
+      "owned": 1
+    },
+    {
+      "grpId": 107768,
+      "owned": 2
+    },
+    {
+      "grpId": 107769,
+      "owned": 1
+    },
+    {
+      "grpId": 107787,
+      "owned": 1
+    },
+    {
+      "grpId": 107784,
+      "owned": 1
+    },
+    {
+      "grpId": 107779,
+      "owned": 1
+    },
+    {
+      "grpId": 107790,
       "owned": 1
     },
     {
@@ -5122,7 +5302,7 @@
     },
     {
       "grpId": 106469,
-      "owned": 2
+      "owned": 3
     },
     {
       "grpId": 106467,
@@ -5174,7 +5354,7 @@
     },
     {
       "grpId": 106303,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106244,
@@ -5194,7 +5374,7 @@
     },
     {
       "grpId": 106289,
-      "owned": 1
+      "owned": 3
     },
     {
       "grpId": 106454,
@@ -5222,7 +5402,7 @@
     },
     {
       "grpId": 106259,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106371,
@@ -5234,7 +5414,7 @@
     },
     {
       "grpId": 106483,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106247,
@@ -5250,7 +5430,7 @@
     },
     {
       "grpId": 106369,
-      "owned": 1
+      "owned": 3
     },
     {
       "grpId": 106424,
@@ -5262,11 +5442,11 @@
     },
     {
       "grpId": 106327,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106252,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106299,
@@ -5346,10 +5526,178 @@
     },
     {
       "grpId": 106499,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106265,
+      "owned": 1
+    },
+    {
+      "grpId": 106526,
+      "owned": 1
+    },
+    {
+      "grpId": 106527,
+      "owned": 1
+    },
+    {
+      "grpId": 106528,
+      "owned": 1
+    },
+    {
+      "grpId": 106529,
+      "owned": 1
+    },
+    {
+      "grpId": 106530,
+      "owned": 1
+    },
+    {
+      "grpId": 106531,
+      "owned": 1
+    },
+    {
+      "grpId": 106532,
+      "owned": 1
+    },
+    {
+      "grpId": 106533,
+      "owned": 1
+    },
+    {
+      "grpId": 106534,
+      "owned": 1
+    },
+    {
+      "grpId": 106535,
+      "owned": 1
+    },
+    {
+      "grpId": 106476,
+      "owned": 1
+    },
+    {
+      "grpId": 106243,
+      "owned": 1
+    },
+    {
+      "grpId": 106391,
+      "owned": 1
+    },
+    {
+      "grpId": 106325,
+      "owned": 1
+    },
+    {
+      "grpId": 106276,
+      "owned": 1
+    },
+    {
+      "grpId": 106231,
+      "owned": 1
+    },
+    {
+      "grpId": 106479,
+      "owned": 1
+    },
+    {
+      "grpId": 106360,
+      "owned": 1
+    },
+    {
+      "grpId": 106481,
+      "owned": 1
+    },
+    {
+      "grpId": 106349,
+      "owned": 1
+    },
+    {
+      "grpId": 106447,
+      "owned": 1
+    },
+    {
+      "grpId": 106335,
+      "owned": 1
+    },
+    {
+      "grpId": 106342,
+      "owned": 1
+    },
+    {
+      "grpId": 106511,
+      "owned": 1
+    },
+    {
+      "grpId": 106435,
+      "owned": 1
+    },
+    {
+      "grpId": 106268,
+      "owned": 1
+    },
+    {
+      "grpId": 106358,
+      "owned": 1
+    },
+    {
+      "grpId": 106229,
+      "owned": 1
+    },
+    {
+      "grpId": 106280,
+      "owned": 1
+    },
+    {
+      "grpId": 106490,
+      "owned": 1
+    },
+    {
+      "grpId": 106376,
+      "owned": 1
+    },
+    {
+      "grpId": 106354,
+      "owned": 1
+    },
+    {
+      "grpId": 106290,
+      "owned": 1
+    },
+    {
+      "grpId": 106355,
+      "owned": 1
+    },
+    {
+      "grpId": 106442,
+      "owned": 2
+    },
+    {
+      "grpId": 106344,
+      "owned": 1
+    },
+    {
+      "grpId": 106241,
+      "owned": 1
+    },
+    {
+      "grpId": 106480,
+      "owned": 1
+    },
+    {
+      "grpId": 106230,
+      "owned": 1
+    },
+    {
+      "grpId": 106500,
+      "owned": 1
+    },
+    {
+      "grpId": 106352,
+      "owned": 1
+    },
+    {
+      "grpId": 106329,
       "owned": 1
     },
     {
@@ -5374,7 +5722,7 @@
     },
     {
       "grpId": 106672,
-      "owned": 1
+      "owned": 3
     },
     {
       "grpId": 106805,
@@ -5390,7 +5738,7 @@
     },
     {
       "grpId": 106660,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106801,
@@ -5398,7 +5746,7 @@
     },
     {
       "grpId": 106599,
-      "owned": 1
+      "owned": 3
     },
     {
       "grpId": 106592,
@@ -5406,15 +5754,15 @@
     },
     {
       "grpId": 106648,
-      "owned": 2
+      "owned": 3
     },
     {
       "grpId": 106654,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106840,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106695,
@@ -5430,19 +5778,19 @@
     },
     {
       "grpId": 106823,
-      "owned": 1
+      "owned": 3
     },
     {
       "grpId": 106882,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106771,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106739,
-      "owned": 1
+      "owned": 3
     },
     {
       "grpId": 106761,
@@ -5474,7 +5822,7 @@
     },
     {
       "grpId": 106628,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106712,
@@ -5486,7 +5834,7 @@
     },
     {
       "grpId": 106833,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106868,
@@ -5494,7 +5842,7 @@
     },
     {
       "grpId": 106775,
-      "owned": 1
+      "owned": 2
     },
     {
       "grpId": 106777,
@@ -5502,7 +5850,7 @@
     },
     {
       "grpId": 106857,
-      "owned": 1
+      "owned": 3
     },
     {
       "grpId": 106707,
@@ -5510,6 +5858,266 @@
     },
     {
       "grpId": 106697,
+      "owned": 2
+    },
+    {
+      "grpId": 106849,
+      "owned": 1
+    },
+    {
+      "grpId": 106769,
+      "owned": 1
+    },
+    {
+      "grpId": 106684,
+      "owned": 1
+    },
+    {
+      "grpId": 106584,
+      "owned": 1
+    },
+    {
+      "grpId": 106827,
+      "owned": 1
+    },
+    {
+      "grpId": 106609,
+      "owned": 1
+    },
+    {
+      "grpId": 106627,
+      "owned": 1
+    },
+    {
+      "grpId": 106615,
+      "owned": 1
+    },
+    {
+      "grpId": 106658,
+      "owned": 1
+    },
+    {
+      "grpId": 106791,
+      "owned": 1
+    },
+    {
+      "grpId": 106631,
+      "owned": 1
+    },
+    {
+      "grpId": 106691,
+      "owned": 1
+    },
+    {
+      "grpId": 106650,
+      "owned": 2
+    },
+    {
+      "grpId": 106594,
+      "owned": 2
+    },
+    {
+      "grpId": 106689,
+      "owned": 1
+    },
+    {
+      "grpId": 106785,
+      "owned": 1
+    },
+    {
+      "grpId": 106747,
+      "owned": 1
+    },
+    {
+      "grpId": 106612,
+      "owned": 1
+    },
+    {
+      "grpId": 106585,
+      "owned": 1
+    },
+    {
+      "grpId": 106851,
+      "owned": 2
+    },
+    {
+      "grpId": 106710,
+      "owned": 1
+    },
+    {
+      "grpId": 106670,
+      "owned": 1
+    },
+    {
+      "grpId": 106867,
+      "owned": 2
+    },
+    {
+      "grpId": 106617,
+      "owned": 1
+    },
+    {
+      "grpId": 106800,
+      "owned": 1
+    },
+    {
+      "grpId": 106723,
+      "owned": 1
+    },
+    {
+      "grpId": 106740,
+      "owned": 1
+    },
+    {
+      "grpId": 106894,
+      "owned": 1
+    },
+    {
+      "grpId": 106895,
+      "owned": 1
+    },
+    {
+      "grpId": 106896,
+      "owned": 1
+    },
+    {
+      "grpId": 106897,
+      "owned": 1
+    },
+    {
+      "grpId": 106898,
+      "owned": 1
+    },
+    {
+      "grpId": 106899,
+      "owned": 1
+    },
+    {
+      "grpId": 106900,
+      "owned": 1
+    },
+    {
+      "grpId": 106901,
+      "owned": 1
+    },
+    {
+      "grpId": 106902,
+      "owned": 1
+    },
+    {
+      "grpId": 106903,
+      "owned": 1
+    },
+    {
+      "grpId": 106826,
+      "owned": 1
+    },
+    {
+      "grpId": 106583,
+      "owned": 1
+    },
+    {
+      "grpId": 106671,
+      "owned": 1
+    },
+    {
+      "grpId": 106608,
+      "owned": 1
+    },
+    {
+      "grpId": 106661,
+      "owned": 1
+    },
+    {
+      "grpId": 106688,
+      "owned": 1
+    },
+    {
+      "grpId": 106666,
+      "owned": 2
+    },
+    {
+      "grpId": 106822,
+      "owned": 1
+    },
+    {
+      "grpId": 106845,
+      "owned": 1
+    },
+    {
+      "grpId": 106750,
+      "owned": 1
+    },
+    {
+      "grpId": 106880,
+      "owned": 2
+    },
+    {
+      "grpId": 106787,
+      "owned": 1
+    },
+    {
+      "grpId": 106783,
+      "owned": 1
+    },
+    {
+      "grpId": 106788,
+      "owned": 1
+    },
+    {
+      "grpId": 106756,
+      "owned": 1
+    },
+    {
+      "grpId": 106786,
+      "owned": 1
+    },
+    {
+      "grpId": 106664,
+      "owned": 1
+    },
+    {
+      "grpId": 106596,
+      "owned": 1
+    },
+    {
+      "grpId": 106776,
+      "owned": 1
+    },
+    {
+      "grpId": 106780,
+      "owned": 1
+    },
+    {
+      "grpId": 106878,
+      "owned": 1
+    },
+    {
+      "grpId": 106702,
+      "owned": 1
+    },
+    {
+      "grpId": 106839,
+      "owned": 1
+    },
+    {
+      "grpId": 106846,
+      "owned": 1
+    },
+    {
+      "grpId": 106755,
+      "owned": 1
+    },
+    {
+      "grpId": 106606,
+      "owned": 1
+    },
+    {
+      "grpId": 106649,
+      "owned": 1
+    },
+    {
+      "grpId": 106728,
       "owned": 1
     },
     {
@@ -5518,6 +6126,10 @@
     },
     {
       "grpId": 106960,
+      "owned": 1
+    },
+    {
+      "grpId": 106959,
       "owned": 1
     }
   ]
